@@ -7,7 +7,7 @@
 According to literature research, dining tables provide people with opportunities to talk, tell stories, and reconnect. Who a person eats with is an important indicator of college students' mental health. Because social and common areas provide college students with a shared space where they can spend time interacting with other residents, social connections between people using these spaces may become stronger. College students may also meet new people when interacting in these spaces, which is a unique opportunity to cultivate a wider network of friendships.
 However, during the transition period, the pressure to prepare and cook meals for other residents may be felt strongly, and fear of being judged may also cause some people to feel anxious when preparing and cooking meals for themselves or roommates in common areas. 88% of young people who plan to live in student housing believe that sharing a living space with people they like is more important than accommodation conditions, so when developing, consider adding portfolio features, or matching mechanisms, to help show their living preferences (e.g., what kind of people they like to socialize with, how much time they like to socialize, and what types of activities they like).
 
-### Key needs of the audience:
+### Key needs of the audience
 **Convenience:** Students need quick and easy solutions to manage meals and social activities. They may not plan meals, preferring to work together spontaneously based on ingredients they have on hand.
 
 **Affordability:** Budget constraints are an important concern. Support this goal by recommending affordable recipes based on ingredients users already have on hand.
@@ -61,7 +61,7 @@ Location and convenience of stores are also determinants of students' dietary be
 Acculturated eating habits were observed among both minority native and international students. **The main reasons for their acculturated eating habits included the availability of specific foods/ingredients, time and convenience, and limited cooking skills.**
 In the case of living away from home, the main dominant factors came from intrapersonal factors and college life, with factors such as time, convenience, and finances being the most discussed sub-themes. However, in the case of living at home, social factors (e.g., social support, parental control, family preferences) emerged as the most decisive factors influencing students' eating behaviors.
 
-### Potential issues:
+### Potential issues
 
 https://doi.org/10.1080/0309877X.2021.1879745
 
