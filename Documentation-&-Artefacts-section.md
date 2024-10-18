@@ -84,7 +84,10 @@ Social spaces were used heavily not only to promote student accommodation but al
 ![Living Away From Home](https://github.com/user-attachments/assets/47be5b35-9b61-438a-a8a3-6ba377e958ff)
 
 
-### frame work(s)
+### Frame work(s)
+[Frameworks on Miro Board](https://miro.com/app/board/uXjVLbdM6EA=/?share_link_id=421653505612)
+
+![frame 3500 (1)](https://github.com/user-attachments/assets/e9104cd4-705b-406f-a572-2560a082f840)
 ### Persona & Scenario(s)
 **User Scenario 1: Socializing in a Public Kitchen**
 
