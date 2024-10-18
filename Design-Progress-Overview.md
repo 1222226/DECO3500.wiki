@@ -1,5 +1,11 @@
 document your evaluations with users, methods you have selected and any analysis of evaluation data.
 # Conference poster & Promotional Material: link to this up front so we see it first; 
+A2 Poster: [Poster PDF](https://drive.google.com/file/d/1cmICVKN6mAXXjNtOammPhc1SzZ1UcutF/view?usp=sharing)
+
+Kickstarter Style Video:
+
+Social Media Presence:
+
 # Link to the prototype, and instructions for how to deploy and use it, including any login
 credentials;
 # Summary: what is the problem/opportunity space and how did you address it?
