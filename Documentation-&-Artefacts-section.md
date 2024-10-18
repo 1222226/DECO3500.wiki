@@ -24,7 +24,7 @@ However, during the transition period, the pressure to prepare and cook meals fo
 
 **Proximity-based food recommendations:** Implement a map feature that highlights nearby stores and their available ingredients, as well as price comparisons. This feature will meet the needs of students looking for affordable and culturally appropriate food options, improve convenience, and save time.
 
-![image](https://github.com/user-attachments/assets/0740baf8-9d4f-43b3-a488-336456699552)
+![University life was the only additional factor found when residing away from home compared to when living at home. Each of the major themes also further differentiated into sub-themes.](https://ars.els-cdn.com/content/image/1-s2.0-S019566632200023X-gr2.jpg)
 
 https://doi.org/10.1080/09638237.2021.1922648
 
@@ -79,8 +79,79 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 ## Design Concept Process
 ### Ideation (s)
+**Key needs Visualisation**
+
+![Living Away From Home](https://github.com/user-attachments/assets/47be5b35-9b61-438a-a8a3-6ba377e958ff)
+
+
 ### frame work(s)
-### Persona&Scenario(s)
+### Persona & Scenario(s)
+**User Scenario 1: Socializing in a Public Kitchen**
+
+![1](https://github.com/user-attachments/assets/9aca246f-668a-4359-a138-35d88479e010)
+
+_Goal:_
+
+Cassie wants to find a recipe that matches what she has in her fridge and uses up the ingredients she has left over from her most recent grocery shopping trip. She plans to use the app to find students with complementary ingredients and to be able to eat together. Eating alone can make her feel lonely.
+
+_Context and Motivation:_
+
+Cassie often buys fresh ingredients to cook but often has a lot of food left over, especially vegetables and meats with a short shelf life and cannot be reduced in quantity. She is used to eating together as a family, and this makes cooking and eating alone feel strange. There are still a lot of ingredients left over from her last trip to the grocery store, and she decides to check if anyone on her floor is also interested in cooking together, rediscovering the joy of sharing a meal with others.
+
+_Events Leading to the Scenario:_
+Cassie recently bought some ingredients for a traditional Chinese hot pot, but after making a small portion herself, she noticed that the remaining ingredients: cabbage, mushrooms, and tofu were starting to go stale.
+She misses sitting around the table with everyone, sharing dishes, and talking.
+She doesn’t have many opportunities to interact with other students in her dorm and feels that cooking together is a great way to meet new people.
+
+_Environment:_
+
+Physical: A shared kitchen within a student accommodation building.
+
+Social: Cassie lives in a multicultural student dorm with residents from different countries. Although she enjoys socializing, she hasn’t had many opportunities to do so since moving in.
+
+Culture: In Chinese culture, communal dining is important. People eat together and food portions are divided so that everyone can eat. Cassie has a hard time with the idea of ​​cooking only for herself and craves the sense of community that comes with communal dining.
+
+_Scenario:_
+
+Cassie opens the app to check if anyone in the dormitory has ingredients that go well with her leftover tofu and vegetables. She selects the "Public kitchen" on her floor and finds that a student from Pakistan, Fatima, has rice and spices that go well with her ingredients, while another girl from Italy, Lisa, can provide beef. She joins this basket, and the other two students also receive a system notification that the team has been successfully formed.
+Cassie finds that Fatima and Lisa are both free from 7 to 9 pm, and she will be free after 5 pm. After selecting their time preference, the system prompts 7 - 9 pm on schedule based on their preferences. The app recommends a few recipes based on the combined ingredients, such as stir-fried tofu with spicy sauce. They vote on the recipe, and once they agree, they get started. The app's step-by-step guide helps the three prepare the dish together. They chat about their favorite foods while cooking.
+
+When the meal is finished, the app reminds them to clean up the kitchen and allows Cassie to post a picture of their completed meal in the app’s community section. Cassie enjoyed the social interaction and felt closer to her dorm mates. She posted photos of their dishes on the app’s community board and invited others to join her next time. She also liked that the app allowed her to invite her friends to join her next time.
+
+For Cassie, the experience was satisfying not only because she used up her ingredients, but also because it reminded her of home. She reconnected with the sense of community and community that she had been missing from cooking.
+
+**User Scenario 2: Preferring a Private Kitchen**
+
+![2](https://github.com/user-attachments/assets/50e35e34-4d97-4fef-b2f9-216debd46830)
+
+_Goal:_
+
+Sato wants to cook a meal in the private kitchen of his dormitory without the stress of a busy, social setting. He doesn't like loud and crowded settings and prefers small gatherings. He also wants to find a recipe that matches the food in the fridge and use up the leftover ingredients from his most recent shopping trip.
+
+_Context and Motivation:_
+
+Sato enjoys the meditative aspect of cooking and sees it as a way to de-stress from his studies. However, the shared kitchen in his dorm is often noisy and crowded, which makes him feel uncomfortable. He prefers to cook in a private kitchen where he can concentrate and work in peace. At the same time, Sato has just arrived in Australia and has not yet made close friends. He feels a bit isolated because cooking alone means he misses the social aspect of eating with others, which was common in his family back home. He hopes the app will allow him to invite one or two close friends to join him in the private kitchen for a quieter, more intimate meal.
+
+_Events Leading to the Scenario:_
+
+Sato bought ingredients to make Japanese curry earlier this week, but after a few meals, he got tired of the food and didn’t want to waste it.
+He wants to have a more controlled, quiet cooking experience while still sharing the meal with a couple of close friends. 
+
+_Environment: _
+
+Physical: Sato has access to a private kitchen in his dorm, which he prefers to use. It’s quieter and has fewer distractions, allowing him to cook at his own pace. 
+
+Social: Although introverted, Sato still craves social connections but in smaller, more intimate settings. He wants to avoid large, noisy groups and focus on cooking with one or two trusted friends. 
+
+Cultural: In Japan, meals are often shared with family in a calm and respectful atmosphere. He prefers this kind of environment and hopes to recreate it. 
+
+_Scenario:_
+
+Sato opens the app to select his room as the private kitchen for his cooking session. He inputs the ingredients he has: carrots, and potatoes, and says he is available from 6.30-9 pm. Then, the app prompts that a French student, John, has joined the Basket and also prefers quieter environments and has chicken breast available. They form a team and book a start time of 6.30 pm. The system shows John's vote: French-style chicken and potatoes recipe, which he created, as a recipe suggestion. Sato is willing to try food from different countries and accepts the recipe.
+Sato appreciates that the app allows him to control the number of participants, ensuring that it will be a small, intimate gathering. The app’s step-by-step guide helps them prepare the meal together, with John taking the lead. The quiet atmosphere allows Sato to enjoy the process, and he feels relaxed throughout the experience. 
+
+After the meal, Sato and John linger in the kitchen, enjoying the peaceful setting. They don’t post their meal to the community board but instead share the experience privately, which fits with Sato’s personality. to a sense of comfort and connection without the stress of a crowded, noisy kitchen.
+
 ### Inspiration/mood boards(c)
 ### Interaction storyboards(s)
 ### UX Goal(s)
