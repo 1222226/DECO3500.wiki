@@ -28,6 +28,19 @@ Additionally, users can rate each other’s cooking after the meal. We have impl
 
 # Process: how did you tackle this problem? Use images and extended captions to explain
 
+## Evaluation Method 
+
+The prototype emphasizes coordination-based multi-user social interactions (pairing ingredients, forming cooking teams, and engaging in collaborative cooking) and values various social preferences. At the same time, the prototype emphasizes scenario setting, showing the use of mobile devices in a shared space of connected student housing. Ensure the application meets real user needs in a mobile, location-based, and socially driven environment. In this case, user-based evaluation provides real insights into how users use the social and collaborative features of the application. Helps ensure that the prototype meets real user needs in a mobile, location-based, and socially driven environment. User-based evaluations that are limited in identifying ongoing user engagement, social dynamics, and mobile-specific behaviours are more appropriate than expert evaluations that predict user usability.
+
+## Design Walkthrough
+
+Design Walkthrough method evaluates design choices by iteratively walking through the flow of an interface or system to understand how well it fits the project goals, user needs, and design principles. Unlike expert-driven methods, Design Walkthrough involve designers, developers, and sometimes even stakeholders, focusing on the overall user experience rather than just the usability of specific tasks. Social interaction, task completion, and user engagement play an important role when applied to multi-user systems. Design Walkthrough provides an opportunity to explore the technical mechanisms and sociocultural interactions embedded in an application. Its focus on guiding users through the various stages of use is critical to identifying the underlying design expectations and cultural values embedded in the app (Light, Burgess, & Duguay, 2018).
+The Design Walkthrough highlighted how specific collaborative environments require thoughtful evaluation of user interactions, task clarity, and feedback mechanisms (Liu & Steed, 2021). These collaborative dynamics, including ingredient sharing and team creation, encourage social collaboration, team formation, and shared cooking in the prototype. It is critical to assess how well users understand and execute these actions in a group setting.
+In addition, the iterative feedback loop of the method allows the team to continuously improve the design based on real user interaction patterns, adapting it to mobile and social environments. The flexibility of this method helps to discover challenges such as ingredient matching or recipe selection in a mobile environment, ensuring that users can intuitively navigate the app's features.
+
+Light, B., Burgess, J., & Duguay, S. (2018). The walkthrough method: An approach to the study of apps. New Media & Society, 20(3), 881–900. https://doi.org/10.1177/1461444816675438
+Liu, Q., & Steed, A. (2021). Social Virtual Reality Platform Comparison and Evaluation Using a Guided Group Walkthrough Method. Frontiers in Virtual Reality, 2. https://doi.org/10.3389/frvir.2021.668181
+
 
 the design process and how your ideas evolved. Mention any limitations and relevant
 theory. 
