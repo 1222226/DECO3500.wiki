@@ -431,6 +431,7 @@ Sato appreciates that the app allows him to control the number of participants, 
 After the meal, Sato and John linger in the kitchen, enjoying the peaceful setting. They don’t post their meal to the community board but instead share the experience privately, which fits with Sato’s personality. to a sense of comfort and connection without the stress of a crowded, noisy kitchen.
 
 ### Inspiration/mood boards(c)
+<img src="https://github.com/user-attachments/assets/e73c7aad-bc4e-4bb5-a5c1-b666748465b7" alt="Emotional Design Worksheet" width="300" />
 
 ### Interaction storyboards(s)
 
