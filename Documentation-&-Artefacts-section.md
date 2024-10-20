@@ -75,11 +75,17 @@ Social spaces were used heavily not only to promote student accommodation but al
 ### Questions and answers collected
 ### Part 1: Background & Daily Habits
 **How often do you cook?**
+
 **Tester 1 Ca:** I cook for myself almost every day, but I might go out to eat with friends on weekends.
+
 **Tester 2 Chen:** I cook every night in my 2b2b student apartment.
+
 **Tester 3 Sun:** Same as above.
+
 **Tester 4 You:** I cook pretty much every day, usually with my roommate.
+
 **Tester 5 Kiki:** I cook about three to four times a week. I usually cook on days when I have more free time, but sometimes I get takeout or eat out with friends.
+
 **Tester 6 Ming: **I cook about twice a week. I usually make enough for leftovers so I don’t have to cook every day, which saves time.
 
 **Do you usually cook alone or with others?**
