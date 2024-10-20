@@ -86,27 +86,27 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 **Tester 5 Kiki:** I cook about three to four times a week. I usually cook on days when I have more free time, but sometimes I get takeout or eat out with friends.
 
-**Tester 6 Ming: ** I cook about twice a week. I usually make enough for leftovers so I don’t have to cook every day, which saves time.
+**Tester 6 Ming:** I cook about twice a week. I usually make enough for leftovers so I don’t have to cook every day, which saves time.
 
 
 **Do you usually cook alone or with others?**
 
 **Tester 1:** Mostly I cook by myself.
 
-**Tester 2: ** I cook and eat with my roommate. We’ve been friends since before we came here.
+**Tester 2:** I cook and eat with my roommate. We’ve been friends since before we came here.
 
-**Tester 3: ** Same as above.
+**Tester 3:** Same as above.
 
 **Tester 4:** I used to cook alone when I lived in student accommodation, but after moving, I cook with my roommate.
 
-**Tester 5: ** I mostly cook by myself because my schedule doesn’t always match up with my friends’. But when I get the chance, I love cooking with friends, especially for special occasions or gatherings.
+**Tester 5:** I mostly cook by myself because my schedule doesn’t always match up with my friends’. But when I get the chance, I love cooking with friends, especially for special occasions or gatherings.
 
 **Tester 6:** I usually cook alone because it helps me manage my time better.
 
 
 **What kind of meals do you prefer to cook?**
 
-**Tester 1: ** I'm not very good at making complicated dishes. I usually make simple pasta and dumplings.
+**Tester 1:** I'm not very good at making complicated dishes. I usually make simple pasta and dumplings.
 
 **Tester 2:** We’re from China, so we mostly cook Chinese food.
 
@@ -116,7 +116,7 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 **Tester 5:** I’m still getting used to the local ingredients, so I usually make something simple and familiar with fewer ingredients.
 
-**Tester 6: ** I like making simple meals like stir-fries, rice, or soups. I prefer recipes that are quick and don’t need a lot of ingredients.
+**Tester 6:** I like making simple meals like stir-fries, rice, or soups. I prefer recipes that are quick and don’t need a lot of ingredients.
 
 **Do you feel that cooking is more of an enjoyable activity or a necessity?**
 
