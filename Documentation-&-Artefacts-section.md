@@ -369,13 +369,20 @@ To alleviate the burden of cooking alone, the app could incorporate features suc
 ### Survey(p)
 
 How do you usually meet or interact with your neighbor?
-###By chance 50%
+
+By chance 50%
+
 At common areas (e.g., kitchen, lounge) 30%
+
 During events organized by the accommodation 20%
 
+
 What motivates you to participate in group activities or social events in the accommodation?
+
 Having fun 75%
+
 Reduce loneliness 25%
+
 
 Thesse indicates that majority of students in student accommodation do not have a strong connection with their neighbors, while they have requirements to social to make fun and reduce loneliness 
 
