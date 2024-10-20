@@ -41,6 +41,22 @@ In addition, the iterative feedback loop of the method allows the team to contin
 Light, B., Burgess, J., & Duguay, S. (2018). The walkthrough method: An approach to the study of apps. New Media & Society, 20(3), 881–900. https://doi.org/10.1177/1461444816675438
 Liu, Q., & Steed, A. (2021). Social Virtual Reality Platform Comparison and Evaluation Using a Guided Group Walkthrough Method. Frontiers in Virtual Reality, 2. https://doi.org/10.3389/frvir.2021.668181
 
+## Evaluation Protocol
+### 1. Scenario: Teaming up for collaborative cooking using a mobile APP 
+* Background: Three international students who living in the same student accommodation building in their first semester in Brisbane do not know each other. They usually cook alone and have basic cooking skills. They are now using a mobile APP designed to encourage collaboration by matching their own ingredients with those of other students to create a shared cooking experience. 
+* Objective: Students need to find cooking partners through ingredient matching to form a cooking group, jointly determine a time and kitchen location in the building and recipes, and share a collaborative experience. 
+* Broader goal: Promote social connections between students in a shared living environment while encouraging efficient use of food resources. Provide a quick channel to connect and collaborate, and easily coordinate with others using mobile devices.
+
+### 2. Tasks： 
+* Step 1: Create an account
+* Step 2: Select a kitchen type 
+* Step 3: Check the availability of ingredients in each Basket of this type, drag the ingredients provided into a Basket and select the free available time,  wait for other students to respond
+* Step 4: Receive a team successful formed request and accept 
+* Step 5: Check the Recipe recommendations and vote for a favorite recipe 
+* Step 6: Check the decided recipe and enter the tutorial 
+* Step 7: Complete this collaborative cooking, publish a experience post to the Community
+
+
 
 the design process and how your ideas evolved. Mention any limitations and relevant
 theory. 
