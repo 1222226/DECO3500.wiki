@@ -444,8 +444,14 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 
 ### social media(c)
 <img src="https://github.com/user-attachments/assets/7130ed58-166c-4f38-b14f-e93bd71f4d05" alt="Image description" width="300" />
-
 [Social Media (INS)](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
+
+**Examples**
+![dec88074e1af4a3a2696ee80966c88d](https://github.com/user-attachments/assets/ace460b8-183f-4132-b394-d47af2e51db5)
+![1c6b071e08cf12b36f5dfaa92b1983f](https://github.com/user-attachments/assets/5bb2998d-5b06-4299-9b71-2ef10c5c9c79)
+![95a9487c07663b06d1ee86f8259130c](https://github.com/user-attachments/assets/aab605f6-bfff-44ff-91b6-5ba549db5ef2)
+![c6cb66241f6f332dc101faaaf91b32c](https://github.com/user-attachments/assets/92734641-bf87-46b1-af15-1f7cdf2f7737)
+![6e97c1ee54111109f58948f206db730](https://github.com/user-attachments/assets/296a9d95-4c5c-436f-ace7-6e8492a511f4)
 
 # Standup Feedback(c)
 ## Standup 1
