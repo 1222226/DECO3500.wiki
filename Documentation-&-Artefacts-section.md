@@ -385,7 +385,9 @@ Reduce loneliness 25%
 
 
 
+
 Thesse indicates that majority of students in student accommodation do not have a strong connection with their neighbors, while they have requirements to social to make fun and reduce loneliness 
+
 
 
 
@@ -415,7 +417,9 @@ Different eating habits 35%
 
 
 
+
 These indicates that the majority of students don’t cook with others oftenly, but they are not against it. This is mainly because there is not a strong connection between students, and their tastes may also vary. If we can match students with similar tastes or those who want to cook the same type of dish, and enable them to communicate online, it could potentially promote collaboration in cooking among students.
+
 
 
 
@@ -426,7 +430,7 @@ Private Kitchen 66.7%
 Public kitchen 33.3%
 
 
-**What features would be most useful to you in a cooking app? (Select up to three) **
+**What features would be most useful to you in a cooking app? (Select up to three)**
 
 Finding nearby students to cook 75%
 
@@ -442,7 +446,9 @@ Sharing comments 50%
 
 
 
+
 These tell us our app should include inviting others to students private kitchen, and focusing on grouping students, sharing recipes and communication among all students. 
+
 
 
 
