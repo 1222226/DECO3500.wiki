@@ -156,12 +156,19 @@ Sato appreciates that the app allows him to control the number of participants, 
 After the meal, Sato and John linger in the kitchen, enjoying the peaceful setting. They don’t post their meal to the community board but instead share the experience privately, which fits with Sato’s personality. to a sense of comfort and connection without the stress of a crowded, noisy kitchen.
 
 ### Inspiration/mood boards(c)
-### Interaction storyboards(s)
-### UX Goal(s)
-### Figma(c)
-### video (c)
-### social media(c)
 
+### Interaction storyboards(s)
+
+### UX Goal(s)
+
+### Figma(c)
+[Figma](https://www.figma.com/design/WYCZJVMgsRhobny5yaH4TK/3500High-fi?node-id=0-1&t=b6CcMDhy2k5rKMz9-1)
+
+### video (c)
+[Video](https://drive.google.com/file/d/1fpoLLzrHryCkm3Wh5mDfbVJeNq6BbNXs/view?usp=sharing)
+
+### social media(c)
+[Social Media (INS)](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
 # Standup Feedback(c)
 ## Standup 1
