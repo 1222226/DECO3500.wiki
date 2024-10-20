@@ -368,10 +368,10 @@ To alleviate the burden of cooking alone, the app could incorporate features suc
 
 ### Survey(p)
 
-How do you usually meet or interact with your neighbor?
-By chance 50%
-At common areas (e.g., kitchen, lounge) 30%
-During events organized by the accommodation 20%
+*How do you usually meet or interact with your neighbor?
+**By chance 50%
+**At common areas (e.g., kitchen, lounge) 30%
+**During events organized by the accommodation 20%
 
 What motivates you to participate in group activities or social events in the accommodation?
 Having fun 75%
