@@ -481,15 +481,20 @@ In addition, the iterative feedback loop of the method allows the team to contin
 ### Mobile Accessibility Interface:
 Most students adapted quickly to the app's interface, finding the navigation intuitive and simple. One student noted that on smaller screens, some buttons felt a bit cramped, and they wished for larger tap areas. Additionally, students felt the app lacked a text size adjustment option, which made extended use, such as reading long recipe steps, somewhat straining.
 
-### Account Creation & Login Process:
+**Account Creation & Login Process:**
 One student suggested that the app offer more login options (e.g., Google or social media account logins) to reduce the time spent on account creation.
 
-### Kitchen Type Selection:
+**Kitchen Type Selection:**
 Two students found the kitchen type selection interface clear and straightforward. However, one student mentioned that the availability of certain kitchens wasn't obvious, especially during peak times, and they wished for real-time updates on kitchen occupancy.
 
-### Ingredient Basket Availability & Drag-and-Drop Feature:
+**Ingredient Basket Availability & Drag-and-Drop Feature:**
 The drag-and-drop feature for ingredients received positive feedback, with students noting it was easy and intuitive to use. However, two students mentioned that on smaller screens, the dragging action was less smooth, particularly when managing multiple ingredients, leading to occasional missteps.
 
-### Team Formation Notification:
+**Team Formation Notification:**
 Students were satisfied with the team formation notifications, describing them as timely and clear. Two students suggested including additional prompts in the notifications, such as an automatic temporary group chat or reminder settings, to ensure team members can confirm their participation ahead of the scheduled time.
 
+### Interviews 
+**1. Was it clear to start using the app and understand how the team forming worked?**
+Student 1: Yeah, it was pretty straightforward. I followed the instructions, and everything made sense. The team forming was clear enough.
+Student 2: The app was easy to use, but I think it could benefit from a short tutorial to walk new users through the steps.
+Student 3: It was clear, but I had a little trouble with ingredient matching. I had to figure out how it worked after trying a few times.
