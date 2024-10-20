@@ -346,7 +346,25 @@ Respondents expressed a desire for the app to provide simple recipes, ingredient
 **Other Suggestions:** Respondents hope the app remains simple and easy to use, provides multilingual support, and offers nutritional advice or health guidelines for group cooking (Tester 5, 6).
 
 ### Observations(y)
+### Key Observations
+1. Differences in Cooking Times
+Users living in multi-bedroom apartments typically find it difficult to cook together with their roommates for breakfast and lunch due to differing schedules. As a result, dinner becomes the primary time for collaborative cooking. In contrast, users living in 1-bedroom apartments almost always cook alone. 
+2. Interaction with Neighbors
+Some users participate in or invite neighbors to cooking activities, but this is generally limited to neighbors they are already familiar with. Users are hesitant to interact with strangers in this context. This highlights a social barrier that may need to be addressed in the app design to encourage broader participation in cooking activities with neighbors. 
+3. Food Management and Waste
+Users frequently purchase ingredients that they are unable to fully consume within a reasonable time, leading to food waste. This is particularly common for users cooking alone. Users often feel discouraged from cooking due to the difficulty in managing ingredients and avoiding waste, especially when the ingredients cannot be used up in one or two meals. The app could incorporate a 'shared ingredient' feature to reduce food waste by allowing users to share surplus ingredients with their neighbors.
+4. Impact of Number of Participants on Cooking Motivation
+The number of participants has a significant impact on users' motivation to cook. When cooking alone, users often struggle to control portion sizes and are discouraged by the additional tasks such as dishwashing. As a result, they may opt to eat out, even when they have ingredients in their refrigerator. Moreover, users frequently abandon cooking when faced with limited ingredient variety, as they may have to eat the same dish for several consecutive days.
+5. Desire for Collaborative Cooking
+Despite the challenges of cooking alone, many users expressed a strong desire for collaborative cooking or ingredient sharing with others. This demonstrates the potential of a feature within the app that encourages users to invite neighbors or friends to cook together, fostering a more social and engaging cooking experience.
 
+### Recommendations
+1. Customization Based on Living Environment
+The app should offer customized interaction models based on the user's living arrangement. For users in 1-bedroom apartments, the focus should be on finding appropriate partners for collaborative cooking. For users in multi-bedroom apartments, the app can help strengthen existing social relationships by facilitating easier coordination for shared meals.
+2. Ingredient Sharing and Recipe Suggestions
+The app should introduce an ingredient-sharing feature where users can offer surplus ingredients to their neighbors. In addition, the app can provide intelligent recipe suggestions based on available ingredients, helping users make the most of what they have and reducing food waste.
+3. Task Automation and Support
+To alleviate the burden of cooking alone, the app could incorporate features such as task automation and clear role assignments during group cooking. This would reduce the users’ concerns about cleaning and portion management, making cooking a more enjoyable and social activity.
 
 ### Survey(p)
 
