@@ -368,7 +368,7 @@ To alleviate the burden of cooking alone, the app could incorporate features suc
 
 ### Survey(p)
 
-How do you usually meet or interact with your neighbor?
+**How do you usually meet or interact with your neighbor?**
 
 By chance 50%
 
@@ -377,24 +377,26 @@ At common areas (e.g., kitchen, lounge) 30%
 During events organized by the accommodation 20%
 
 
-What motivates you to participate in group activities or social events in the accommodation?
+**What motivates you to participate in group activities or social events in the accommodation?**
 
 Having fun 75%
 
 Reduce loneliness 25%
 
 
+
 Thesse indicates that majority of students in student accommodation do not have a strong connection with their neighbors, while they have requirements to social to make fun and reduce loneliness 
 
 
-How interested would you be in cooking collaboratively with others?
+
+**How interested would you be in cooking collaboratively with others?**
 
 50%natural 
 
 50%somewhat interest 
 
 
-How often do you ever cook with others (e.g., friends or neighbors)? 
+**How often do you ever cook with others (e.g., friends or neighbors)? **
 
 50% rarely,
 
@@ -403,7 +405,7 @@ How often do you ever cook with others (e.g., friends or neighbors)?
 25% a few times a month.
 
 
-What prevents you from cooking with others more often?
+**What prevents you from cooking with others more often?**
 
 Lack of time 15%
 
@@ -412,17 +414,19 @@ I don’t know my neighbors well enough 50%
 Different eating habits 35%
 
 
+
 These indicates that the majority of students don’t cook with others oftenly, but they are not against it. This is mainly because there is not a strong connection between students, and their tastes may also vary. If we can match students with similar tastes or those who want to cook the same type of dish, and enable them to communicate online, it could potentially promote collaboration in cooking among students.
 
 
-Where would you always cook with others?
+
+**Where would you always cook with others?**
 
 Private Kitchen 66.7%
 
 Public kitchen 33.3%
 
 
-What features would be most useful to you in a cooking app? (Select up to three) 
+**What features would be most useful to you in a cooking app? (Select up to three) **
 
 Finding nearby students to cook 75%
 
@@ -437,7 +441,9 @@ Checking meals and health related data 10%
 Sharing comments 50% 
 
 
+
 These tell us our app should include inviting others to students private kitchen, and focusing on grouping students, sharing recipes and communication among all students. 
+
 
 
 ## Design Requirements(initial&revised)(p)
