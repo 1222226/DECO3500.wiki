@@ -584,7 +584,11 @@ During this Stand-up meeting, we presented a frontend prototype showing how stud
 ![f4a2e8138ac6fca33b024c9ec5de30d](https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890)
 ![0a61956d205882fbc4509aa32363c27](https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8)
 
-
+<div>
+    <img src="https://github.com/user-attachments/assets/48d51a33-df14-4c99-bace-466aad4c1465" alt="Figma 1" width="400" height="250" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890" alt="Figma 2" width="400" height="250" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8" alt="Figma 3" width="400" height="250" style="float: left; margin-right: 10px;" />
+</div>
 
 
 In addition, our mentor pointed out that we had initially planned to use only frontend technology to create a fixed-process simulation. However, he recommended that we consider using Firebase to build a simple backend system. This suggestion led us to rethink our technical approach. By adopting Firebase, we not only simplified the backend development but also quickly created an application with real interactive capabilities.
