@@ -39,10 +39,49 @@ We began by clearly defining the problem: international students in student acco
 * Cultural differences in food preferences create obstacles in choosing ingredients and cooking habits.
 * There are limited options for meal planning and collaboration, and students lack convenient tools to help them organize and execute group meals.
 
+## 2. Literature Research
+We explored existing research on social dining, international students' mental health, and communal living. The literature highlighted the importance of shared dining in fostering social connections and improving well-being, but also pointed out the potential stress and conflicts that can arise in communal spaces. This helped us gain a deeper understanding of the emotional and social aspects of the problem.
+
+**Related Theory:** Theories regarding communal dining spaces and their impact on mental health provided the foundation for our design approach. We learned that while shared meals can strengthen relationships, they can also lead to anxiety when there is pressure to perform or meet social expectations.
+
+## 3. Interviews and Observations
+
+Building on the theoretical foundation, we conducted interviews and observations with international students living in student accommodations with both shared and private kitchens. This allowed us to gather real insights into how students navigate social interactions and their experiences with cooking in communal spaces.
+
+### Key Findings:
+
+* Most participants cook daily and prefer simple, quick meals. Cooking is seen as both a necessity and a way to relax, depending on the individual.
+* Participants were generally positive about cooking with others, seeing it as a chance to socialize, though some expressed concerns about social anxiety when cooking with strangers.
+* Desired app features include simple recipes, ingredient substitution, task division, and better communication before cooking. They also emphasized the importance of food hygiene and fairness in ingredient sharing.
+* Challenges included differing taste preferences, kitchen cleanliness, and coordination in group cooking.
+* Participants suggested the app could improve social experiences, offer multi-language support, and provide nutritional advice.
+
+### 4. Initial Design and Features
+Based on our findings, we developed a collaborative cooking app that focuses on reducing social pressure and making cooking a more enjoyable group activity. The app’s key features included:
+
+* A virtual ingredient basket where users could combine their ingredients to generate recipes.
+* The ability to choose between private and public kitchens for cooking.
+* Simple, user-friendly design to foster spontaneous group cooking.
+
+### 5. Iterating Based on Feedback
+
+As we continued testing the app, we refined the design by addressing additional user needs, such as:
+
+* Adding options to choose specific cuisines, gender preferences, and locations.
+* Handling cancellations and incomplete ingredients in group cooking sessions.
+* Introducing more detailed feedback mechanisms and nutritional advice.
+
+### 6. Final Refinements and Limitations
+
+**Through further iterations, we included:**
+
+* Multi-language support for a broader user base.
+* Tools like cooking timers and ingredient measurements to enhance the user experience.
+* More pre-cooking communication to ensure clear task division.
+
+Limitations: While the app addresses many core issues, there are still challenges around balancing cultural preferences and ensuring fair task allocation in group cooking sessions. Despite these limitations, our app significantly enhances the cooking and socializing experience for international students, fostering stronger connections and reducing stress in shared living environments.
 
 
-the design process and how your ideas evolved. Mention any limitations and relevant
-theory. 
 
 
 # Include a list of who did what in the project. 
