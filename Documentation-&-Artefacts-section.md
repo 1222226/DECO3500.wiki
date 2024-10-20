@@ -469,7 +469,17 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 
 ## Standup 1
 
+Based on the feedback after the sixth week of presentations, we revisited the focus of the project as well as the target audience and made adjustments to the programme. We defined the target audience as international students living in student residences, focusing on their social needs and cooking issues. Prior to the stand-up session, the group had completed low-fidelity prototyping, user interviews, observations, and literature research.** Based on the feedback from our tutors**, it was suggested that we further define the technical route and decide whether to develop VR-related games, websites, or mobile applications. At the same time, it was also necessary to clarify which functions were core functions that had to be realised, and which were secondary functions that could be appropriately simplified or skipped. The mentor also pointed out that progress and adjustments should be documented in the wiki throughout the design and development process.
+
+After that, we reassessed the direction of the project. We were faced with two technical choices: to develop traditional web pages using HTML, CSS, and JavaScript and map them to mobile, or to develop a native Android application. After group discussions and weighing the options, we decided to develop an Android app to better suit the user needs and achieve the planned functionality.
+
 ## Standup 2
+
+During this Stand-up meeting, after gaining a thorough understanding of our current feature design and technical implementation, our tutor acknowledged and appreciated our new app design, encouraging us to further develop and refine its functionalities. She believed that we had established a solid foundation and saw the potential for deeper exploration in terms of functionality and user experience.
+
+In addition, our mentor pointed out that we had initially planned to use only frontend technology to create a fixed-process simulation. However, he recommended that we consider using Firebase to build a simple backend system. This suggestion led us to rethink our technical approach. By adopting Firebase, we not only simplified the backend development but also quickly created an application with real interactive capabilities.
+
+Firebase’s pre-built infrastructure and automated configurations greatly reduced the time we needed to invest in backend development, while offering features like real-time databases and user authentication. This allowed our project to evolve from a basic simulation to a truly interactive platform. The change not only enhanced the functionality of our app but also laid a strong foundation for potential future expansions. By making this adjustment, we significantly improved our development efficiency, ensuring the project is more aligned with real user needs.
 
 # Prototyping process/construction/iterative builds
 
