@@ -450,3 +450,33 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 ## Standup 2
 
 # Prototyping process/construction/iterative builds
+
+# Evaluation Method 
+The prototype emphasizes coordination-based multi-user social interactions (pairing ingredients, forming cooking teams, and engaging in collaborative cooking) and values various social preferences. At the same time, the prototype emphasizes scenario setting, showing the use of mobile devices in a shared space of connected student housing. Ensure the application meets real user needs in a mobile, location-based, and socially driven environment. In this case, user-based evaluation provides real insights into how users use the social and collaborative features of the application. Helps ensure that the prototype meets real user needs in a mobile, location-based, and socially driven environment. User-based evaluations that are limited in identifying ongoing user engagement, social dynamics, and mobile-specific behaviours are more appropriate than expert evaluations that predict user usability.
+
+## Design Walkthrough
+Design Walkthrough method evaluates design choices by iteratively walking through the flow of an interface or system to understand how well it fits the project goals, user needs, and design principles. Unlike expert-driven methods, Design Walkthrough involve designers, developers, and sometimes even stakeholders, focusing on the overall user experience rather than just the usability of specific tasks. Social interaction, task completion, and user engagement play an important role when applied to multi-user systems. Design Walkthrough provides an opportunity to explore the technical mechanisms and sociocultural interactions embedded in an application. Its focus on guiding users through the various stages of use is critical to identifying the underlying design expectations and cultural values embedded in the app (Light, Burgess, & Duguay, 2018).
+The Design Walkthrough highlighted how specific collaborative environments require thoughtful evaluation of user interactions, task clarity, and feedback mechanisms (Liu & Steed, 2021). These collaborative dynamics, including ingredient sharing and team creation, encourage social collaboration, team formation, and shared cooking in the prototype. It is critical to assess how well users understand and execute these actions in a group setting.
+In addition, the iterative feedback loop of the method allows the team to continuously improve the design based on real user interaction patterns, adapting it to mobile and social environments. The flexibility of this method helps to discover challenges such as ingredient matching or recipe selection in a mobile environment, ensuring that users can intuitively navigate the app's features.
+
+## Evaluation Protocol
+### 1. Scenario: Teaming up for collaborative cooking using a mobile APP 
+*Background: Three international students who living in the same student accommodation building in their first semester in Brisbane do not know each other. They usually cook alone and have basic cooking skills. They are now using a mobile APP designed to encourage collaboration by matching their own ingredients with those of other students to create a shared cooking experience. 
+
+*Objective: Students need to find cooking partners through ingredient matching to form a cooking group, jointly determine a time and kitchen location in the building and recipes, and share a collaborative experience. 
+
+*Broader goal: Promote social connections between students in a shared living environment while encouraging efficient use of food resources. Provide a quick channel to connect and collaborate, and easily coordinate with others using mobile devices.
+
+## 2. Tasks： 
+o	Step 1: Create an account
+o	Step 2: Select a kitchen type 
+o	Step 3: Check the availability of ingredients in each Basket of this type, drag the ingredients provided into a Basket and select the free available time,  wait for other students to respond
+o	Step 4: Receive a team successful formed request and accept 
+o	Step 5: Check the Recipe recommendations and vote for a favorite recipe 
+o	Step 6: Check the decided recipe and enter the tutorial 
+o	Step 7: Complete this collaborative cooking, publish a experience post to the Community
+
+## 3. Technology Impact Results Feedback: 
+### Observations: 
+
+
