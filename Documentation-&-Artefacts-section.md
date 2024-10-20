@@ -431,13 +431,19 @@ Sato appreciates that the app allows him to control the number of participants, 
 After the meal, Sato and John linger in the kitchen, enjoying the peaceful setting. They don’t post their meal to the community board but instead share the experience privately, which fits with Sato’s personality. to a sense of comfort and connection without the stress of a crowded, noisy kitchen.
 
 ### Inspiration/mood boards(c)
-<img src="https://github.com/user-attachments/assets/e73c7aad-bc4e-4bb5-a5c1-b666748465b7" alt="Emotional Design Worksheet" width="300" />
+<img src="https://github.com/user-attachments/assets/e73c7aad-bc4e-4bb5-a5c1-b666748465b7" alt="Emotional Design Worksheet" width="500" />
 
 ### Interaction storyboards(s)
 
 ### UX Goal(s)
 
 ### Figma(c)
+![Figma1](https://github.com/user-attachments/assets/51f5f5bb-5220-402a-90a0-609c3837b373)
+![Figma2](https://github.com/user-attachments/assets/27d20a84-20c2-4a17-b466-d9766b618b18)
+![Figma3](https://github.com/user-attachments/assets/9fcaec46-25f6-4321-a1a7-4cac61ec2e09)
+![Figma4](https://github.com/user-attachments/assets/fd5f4d5f-2b88-468f-bfbe-231463231fc4)
+![Figma5](https://github.com/user-attachments/assets/f7edee50-48ac-4aa8-807b-8c3a69d24fea)
+
 [Figma](https://www.figma.com/design/WYCZJVMgsRhobny5yaH4TK/3500High-fi?node-id=0-1&t=b6CcMDhy2k5rKMz9-1)
 
 ### video (c)
