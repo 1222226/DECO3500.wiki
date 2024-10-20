@@ -478,7 +478,7 @@ In addition, the iterative feedback loop of the method allows the team to contin
 
 ## 3. Technology Impact Results Feedback: 
 ### Observations: 
-### Mobile Accessibility Interface:
+**Mobile Accessibility Interface:**
 Most students adapted quickly to the app's interface, finding the navigation intuitive and simple. One student noted that on smaller screens, some buttons felt a bit cramped, and they wished for larger tap areas. Additionally, students felt the app lacked a text size adjustment option, which made extended use, such as reading long recipe steps, somewhat straining.
 
 **Account Creation & Login Process:**
@@ -495,6 +495,9 @@ Students were satisfied with the team formation notifications, describing them a
 
 ### Interviews 
 **1. Was it clear to start using the app and understand how the team forming worked?**
+
 Student 1: Yeah, it was pretty straightforward. I followed the instructions, and everything made sense. The team forming was clear enough.
+
 Student 2: The app was easy to use, but I think it could benefit from a short tutorial to walk new users through the steps.
+
 Student 3: It was clear, but I had a little trouble with ingredient matching. I had to figure out how it worked after trying a few times.
