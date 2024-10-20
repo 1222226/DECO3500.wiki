@@ -88,6 +88,7 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 **Tester 6 Ming: **I cook about twice a week. I usually make enough for leftovers so I don’t have to cook every day, which saves time.
 
+
 **Do you usually cook alone or with others?**
 
 **Tester 1:** Mostly I cook by myself.
@@ -101,6 +102,7 @@ Social spaces were used heavily not only to promote student accommodation but al
 **Tester 5: **I mostly cook by myself because my schedule doesn’t always match up with my friends’. But when I get the chance, I love cooking with friends, especially for special occasions or gatherings.
 
 **Tester 6:** I usually cook alone because it helps me manage my time better.
+
 
 **What kind of meals do you prefer to cook?**
 
