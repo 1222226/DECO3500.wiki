@@ -10,6 +10,7 @@ Social Media Presence:
 
 # Link to the prototype, and instructions for how to deploy and use it, including any login
 credentials;
+see Code and Readme.md 
 # Summary: what is the problem/opportunity space and how did you address it?
 
 ## Problem/Opportunity Space:
