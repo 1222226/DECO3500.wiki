@@ -572,12 +572,20 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 ## Standup 1
 
 Based on the feedback after the sixth week of presentations, we revisited the focus of the project as well as the target audience and made adjustments to the programme. We defined the target audience as international students living in student residences, focusing on their social needs and cooking issues. Prior to the stand-up session, the group had completed low-fidelity prototyping, user interviews, observations, and literature research. Based on the feedback from our tutors, it was suggested that we further define the technical route and decide whether to develop VR-related games, websites, or mobile applications. At the same time, it was also necessary to clarify which functions were core functions that had to be realised, and which were secondary functions that could be appropriately simplified or skipped. The mentor also pointed out that progress and adjustments should be documented in the wiki throughout the design and development process.
+<img width="809" alt="image" src="https://github.com/user-attachments/assets/7338a9d0-47be-4363-9c4b-5f00e762a49f">
+
 
 After that, we reassessed the direction of the project. We were faced with two technical choices: to develop traditional web pages using HTML, CSS, and JavaScript and map them to mobile, or to develop a native Android application. After group discussions and weighing the options, we decided to develop an Android app to better suit the user needs and achieve the planned functionality.
 
 ## Standup 2
 
-During this Stand-up meeting, after gaining a thorough understanding of our current feature design and technical implementation, our tutor acknowledged and appreciated our new app design, encouraging us to further develop and refine its functionalities. She believed that we had established a solid foundation and saw the potential for deeper exploration in terms of functionality and user experience.
+During this Stand-up meeting, we presented a frontend prototype showing how students can add ingredients and select a menu.After gaining a thorough understanding of our current feature design and technical implementation, our tutor acknowledged and appreciated our new app design, encouraging us to further develop and refine its functionalities. She believed that we had established a solid foundation and saw the potential for deeper exploration in terms of functionality and user experience. 
+![2dcf0149626e0aedb73dc739c3bb377](https://github.com/user-attachments/assets/48d51a33-df14-4c99-bace-466aad4c1465)
+![f4a2e8138ac6fca33b024c9ec5de30d](https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890)
+![0a61956d205882fbc4509aa32363c27](https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8)
+
+
+
 
 In addition, our mentor pointed out that we had initially planned to use only frontend technology to create a fixed-process simulation. However, he recommended that we consider using Firebase to build a simple backend system. This suggestion led us to rethink our technical approach. By adopting Firebase, we not only simplified the backend development but also quickly created an application with real interactive capabilities.
 
