@@ -132,6 +132,195 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 **Tester 6:** For me, it’s mostly a necessity, but when I have time to try new recipes or cook with friends, I also find it enjoyable.
 
+**Part 2: Socializing & Collaborative Cooking**
+
+**How interested would you be in participating in cooking with other students? (Any experience/challenges?)**
+
+**Tester 1:** I’m actually quite interested, but I’m a bit shy and nervous about communicating with strangers. You could say I have a bit of social anxiety, which is why I’ve rarely tried it. However, I have cooked with my friends before. I feel like taking that first step is really difficult for me.
+
+**Tester 2:** I enjoy cooking with other students—it saves time, and we can chat and have fun. I usually cook with classmates during group meals. As for challenges, everyone has a different pace, so there could be conflicts with task division.
+
+**Tester 3:** I think cooking together makes things faster. We often cook as a group of three, and when we prepare together, we have a wider variety of dishes, and it saves time. / I’m not very keen on cooking with people I don’t know well because it can feel a bit uncomfortable, and it takes a long time to coordinate in advance. But if everything is planned out, it’s much easier.
+
+**Tester 4:** I think cooking with others is fun, and it saves a lot of time since I don’t have to do everything by myself. From my experience, I’ve never had any conflicts, as I’m a pretty easygoing person and I’m happy to go along with other people’s ideas.
+
+**Tester 5:** I’m very interested in cooking with other students, especially when we can share recipes and cooking tips. The main challenge is coordinating everyone’s schedules to find a time that works for everyone.
+
+**Tester 6:** I’m quite interested in cooking with other students, especially when I get to try new recipes and learn about different cuisines. The challenge might be coordinating everyone’s time and preferences.
+
+**How do you think group cooking could help with socializing or building relationships?**
+
+**Tester 1:** It sounds interesting, but I would consider whether I could really get to know the person and if they could become a friend.
+
+**Tester 2:** Yes, I think it could bring a lot of social benefits.
+
+**Tester 3:** Maybe, it depends on the person and the situation.
+
+**Tester 4:** Sounds good to me.
+
+**Tester 5:** Group cooking is a great way to meet new people and build friendships. It provides a relaxed environment where people can get to know each other through a shared activity and learn about each other’s culture through food.
+
+**Tester 6:** It can help people interact in a relaxed setting and get to know each other better during the cooking process, which can help build relationships.
+
+Part 3: App Features & Needs
+
+**What kind of methods would you look for to prepare a meal?**
+
+**Tester 1:** Sometimes I just buy whatever ingredients and cook something based on my instincts.
+
+**Tester 2:** I usually search for simple recipes, especially ones tailored for international students that adapt to local ingredients.
+
+**Tester 3:** I check tutorials in apps.
+
+**Tester 4:** I look up how others cook in apps.
+
+**Tester 5:** I prefer tutorials with easy-to-follow steps that don’t require too many special ingredients. Step-by-step instructions with photos or videos would be really helpful.
+
+**Tester 6:** I like recipes with simple, clear steps. Having a shopping list or ingredient substitution suggestions would also be useful.
+
+**If an app allowed you to invite others to cook with you, how would you want that process to work?**
+
+**Tester 1:** I hope I can add some randomness, I like the feeling of the unknown!
+
+**Tester 2:** I’d want it to have a filtering and matching system so I could find people with similar cooking styles and interests.
+
+**Tester 3:** I hope it matches people with similar tastes, and communication should be easy. / It would be great if we could select the type of cuisine we want to cook, like Chinese food.
+
+**Tester 4:** I’d prefer people around my age, and ideally, all the participants would be the same gender.
+
+**Tester 5:** I’d like the app to have a matching feature that helps find users with similar cooking interests or dietary preferences. It should also have options to set the time and place for group cooking.
+
+**Tester 6:** I’d want the app to let me set up an event with details like the time and menu, and then send out invites based on participants’ availability and preferences.
+
+**Would you be comfortable sharing your ingredients with others? If not, what are your concerns?**
+
+**Tester 1:** I'd love to, I always enjoy all kinds of things with other people, so I have no problem with that.
+
+**Tester 2:** I’m willing to share, but I’d be concerned if the other person isn’t hygienic, especially if there’s a big economic difference.
+
+**Tester 3:** I’m okay with sharing, any ingredients are fine.
+
+**Tester 4:** I’m willing to share, but I hope the other person doesn’t waste food. It’d be better if we all bring ingredients of similar value to avoid any unpleasantness.
+
+**Tester 5:** I’m willing to share ingredients as long as it’s with people I trust. My main concern would be making sure everyone brings good-quality ingredients and that the amounts are fair to avoid unfair situations.
+
+**Tester 6:** I’m totally fine with sharing; it’s not a big deal to me.
+
+**Do you prefer to cook in a public or private kitchen? Why?**
+
+**Tester 1:** I like cooking in a public kitchen. I’m not a fan of having people come into my personal space, especially if many people are around.
+
+**Tester 2:** I prefer cooking in my own kitchen because I’m a bit of a neat freak, and I feel more comfortable inviting friends over when the kitchen is clean.
+
+**Tester 3:** Private kitchen, because everything I need is there, and I trust the cleanliness.
+
+**Tester 4:** Private kitchen, but since we share a kitchen with four people, it’s more like a public kitchen. I hope everyone keeps it clean. If I had my own studio, I wouldn’t like others coming over to cook. If there are many people, I’d use the public kitchen in the apartment—it depends on the number of people and whether I know them, as well as their gender.
+
+**Tester 5:** I prefer cooking in a private kitchen because it’s more convenient, and I can control the cleanliness. However, if the public kitchen is well-maintained, I wouldn’t mind cooking there.
+
+**Tester 6:** It depends on the number of people. If it’s a small group, a private kitchen is fine. If there are many people, then I’d use a public kitchen.
+
+**What additional support would you want the app to provide during the cooking process? (e.g., recipes, time management, task distribution)**
+
+**Tester 1:** I’d like to see recipes and some tips for common issues that might come up.
+
+**Tester 2:** Task distribution is important to make sure everyone contributes to the cooking.
+
+**Tester 3:** I’d like the app to let me pick the type of cuisine.
+
+**Tester 4:** Recipes, preferably random ones for more variety, so I’m not stuck cooking just one type of food. Also, it’d be helpful to have a timer for each dish.
+
+**Tester 5:** Video tutorials would be great for real-time guidance while cooking.
+
+**Tester 6:** I’d like features like timers, ingredient measurement, and a way to coordinate cooking tasks so everyone has something to do.
+
+**Part 4: Challenges & Opportunities**
+
+**What do you think are the biggest challenges in organizing group cooking sessions?**
+
+**Tester 1:** If there are too many people, it could get chaotic with everyone crowded together trying to do the same thing. Also, some tasks might be neglected because no one wants to do them. Communication and coordination are the biggest issues.
+
+**Tester 2:** Differences in taste, ingredient preparation, and disagreements could cause conflicts. Pre-screening can help reduce these issues.
+
+**Tester 3:** Taste differences, and if it’s a private kitchen, space could be an issue. If it’s public, I might worry about where to cook.
+
+**Tester 4:** Probably differences in taste.
+
+**Tester 5:** International students have different food cultures and preferences. The challenge is organizing the cooking session in a way that respects all cultural habits without offending anyone.
+
+**Tester 6:** Cleaning up after cooking is a big challenge. A lot of people might not want to participate in cleaning, and if the kitchen isn’t clean, it could discourage participation.
+
+**What are the key factors that would make you want to continue using this app for group cooking?**
+
+**Tester 1:** If I make some good new friends, I’d probably want to keep meeting more people.
+
+**Tester 2:** If my first experience is good and I get positive feedback, I’d continue using it.
+
+**Tester 3:** Automatically generated recipes, timers, cooking tips, and the chance to make friends.
+
+**Tester 4:** It might be hard because if I meet new friends through the app, we might just cook together privately afterward and not need the app anymore.
+
+**Tester 5:** A good experience, such as smooth organization and communication, would make me want to continue using the app. Features that simplify the process and make group cooking easier are also important.
+
+**Tester 6:** Good organization and communication would motivate me to keep using the app. Functions that simplify planning and managing group cooking are key too.
+
+Part 5: Future Outlook & Suggestions
+
+**How do you think this app could improve your social experience in student accommodation?**
+
+**Tester 1:** I hope the app helps me meet new friends.
+
+**Tester 2:** I think it could help me make more friends.
+
+**Tester 3:** Yes, I think I could meet friends from different countries.
+
+**Tester 4:** I think it’s more about expanding my social circle.
+
+**Tester 5:** This app could help me meet more people and expand my social network through group cooking.
+
+**Tester 6:** This app could help me meet more students and create social opportunities through group cooking.
+
+**Do you think the mutual evaluation feature after cooking would be useful? What aspects should it cover?**
+
+**Tester 1:** I think it could follow a rating system similar to Uber.
+
+**Tester 2:** It could cover friendliness, variety, and generosity, but it doesn’t need to be too detailed—more of an overall evaluation.
+
+**Tester 3:** Communication efficiency, personality, attitude, and speaking style.
+
+**Tester 4:** It should assess the person’s character. There should be a simple “like” or “dislike” option without comments that could hurt the user.
+
+**Tester 5:** If the evaluation feature is respectful and constructive, it could be useful. It should focus on communication, collaboration, and the overall cooking experience.
+
+**Tester 6:** I’m not sure this feature is necessary. If someone leaves a negative review out of spite, it could harm the user experience.
+
+**What would motivate you to recommend this app to other students?**
+
+**Tester 1:** If I find it really useful, and can invite some classmates I was not familiar with to become familiar with it, or if sharing can bring me practical rewards hahaha.
+
+**Tester 2:** If it helps me expand my social circle and makes me feel warmth and humanity, I would recommend it.
+
+**Tester 3:** It’s convenient, gives me cooking ideas, makes the process easier, and helps me meet more people.
+
+**Tester 4:** You could share a link to invite acquaintances to get to know each other better, or offer rewards for recommending the app to others.
+
+**Tester 5:** If the app really helps solve the “What should I eat today?” problem and makes cooking easier and more fun, I would recommend it to others.
+
+**Tester 6:** If the app provides timely and effective support or feedback when cooking problems arise, I would highly recommend it.
+
+**Do you have any other suggestions or expectations for this app?**
+
+**Tester 1:** Not really. 
+
+**Tester 2:** I hope it’s simple and convenient, not too complicated to use, but it should have some identity verification. It shouldn’t require too many downloads.
+
+**Tester 3:** If someone cancels, it could be a big drawback. What happens if no one else joins? Do I have to cook alone? How do we ensure everyone brings enough ingredients, and how do we handle cultural food differences?
+
+**Tester 4:** No suggestions for now.
+
+**Tester 5:** I hope the app can provide some nutritional advice to help us consider diet balance and health when cooking.
+
+**Tester 6:** I hope it supports multiple languages to attract more international students from different cultural backgrounds, promoting cross-cultural exchange.
 
 ### **Summary of key points of the interview**
 ### Part 1: Background and Daily Habits
