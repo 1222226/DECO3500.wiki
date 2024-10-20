@@ -118,6 +118,20 @@ Social spaces were used heavily not only to promote student accommodation but al
 
 **Tester 6: **I like making simple meals like stir-fries, rice, or soups. I prefer recipes that are quick and don’t need a lot of ingredients.
 
+**Do you feel that cooking is more of an enjoyable activity or a necessity?**
+
+**Tester 1:** Since I’m not very good at cooking, especially because I had never cooked for myself before coming to Australia for school, it has become a task I have to manage every day. I often struggle with deciding what to eat and usually end up making the simplest meals just to get by.
+
+**Tester 2:** It depends. If I’m exhausted from studying, cooking feels like a waste of time. But when I have more time, it’s relaxing because I get to choose and organize things myself.
+
+**Tester 3:** It’s definitely a task I have to complete. I find cooking tiring, especially the grocery shopping and prepping part—it takes a lot of time.
+
+**Tester 4:** Both. When I’m busy, it’s a heavy chore, but when I have free time, it’s something I enjoy.
+
+**Tester 5:** I don’t have strong feelings about cooking. It’s just a part of my daily routine—not something I really enjoy, but not a big burden either. If I don’t feel like cooking, I just eat out.
+
+**Tester 6:** For me, it’s mostly a necessity, but when I have time to try new recipes or cook with friends, I also find it enjoyable.
+
 
 ### **Summary of key points of the interview**
 ### Part 1: Background and Daily Habits
