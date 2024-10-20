@@ -3,8 +3,10 @@ document your evaluations with users, methods you have selected and any analysis
 A2 Poster: [Poster PDF](https://drive.google.com/file/d/1cmICVKN6mAXXjNtOammPhc1SzZ1UcutF/view?usp=sharing)
 
 Kickstarter Style Video:
+[Video](https://drive.google.com/file/d/1fpoLLzrHryCkm3Wh5mDfbVJeNq6BbNXs/view?usp=sharing)
 
 Social Media Presence:
+[Social Media](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
 # Link to the prototype, and instructions for how to deploy and use it, including any login
 credentials;
