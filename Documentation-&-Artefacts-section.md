@@ -444,6 +444,8 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 
 ### social media(c)
 ![10a3fe0a0746fb591a0748ea371e9e6](https://github.com/user-attachments/assets/7130ed58-166c-4f38-b14f-e93bd71f4d05)
+<img src="https://github.com/user-attachments/assets/7130ed58-166c-4f38-b14f-e93bd71f4d05" alt="Image description" width="300" />
+
 [Social Media (INS)](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
 # Standup Feedback(c)
