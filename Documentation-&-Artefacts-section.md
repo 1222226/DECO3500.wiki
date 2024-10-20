@@ -461,20 +461,20 @@ In addition, the iterative feedback loop of the method allows the team to contin
 
 ## Evaluation Protocol
 ### 1. Scenario: Teaming up for collaborative cooking using a mobile APP 
-* Background: Three international students who living in the same student accommodation building in their first semester in Brisbane do not know each other. They usually cook alone and have basic cooking skills. They are now using a mobile APP designed to encourage collaboration by matching their own ingredients with those of other students to create a shared cooking experience. 
+* **Background:** Three international students who living in the same student accommodation building in their first semester in Brisbane do not know each other. They usually cook alone and have basic cooking skills. They are now using a mobile APP designed to encourage collaboration by matching their own ingredients with those of other students to create a shared cooking experience. 
 
-* Objective: Students need to find cooking partners through ingredient matching to form a cooking group, jointly determine a time and kitchen location in the building and recipes, and share a collaborative experience. 
+* **Objective:** Students need to find cooking partners through ingredient matching to form a cooking group, jointly determine a time and kitchen location in the building and recipes, and share a collaborative experience. 
 
-* Broader goal: Promote social connections between students in a shared living environment while encouraging efficient use of food resources. Provide a quick channel to connect and collaborate, and easily coordinate with others using mobile devices.
+* **Broader goal: **Promote social connections between students in a shared living environment while encouraging efficient use of food resources. Provide a quick channel to connect and collaborate, and easily coordinate with others using mobile devices.
 
 ## 2. Tasks： 
-1. Step 1: Create an account
-1. Step 2: Select a kitchen type 
-1. Step 3: Check the availability of ingredients in each Basket of this type, drag the ingredients provided into a Basket and select the free available time,  wait for other students to respond
-1. Step 4: Receive a team successful formed request and accept 
-1. Step 5: Check the Recipe recommendations and vote for a favorite recipe 
-1. Step 6: Check the decided recipe and enter the tutorial 
-1. Step 7: Complete this collaborative cooking, publish a experience post to the Community
+* Step 1: Create an account
+* Step 2: Select a kitchen type 
+* Step 3: Check the availability of ingredients in each Basket of this type, drag the ingredients provided into a Basket and select the free available time,  wait for other students to respond
+* Step 4: Receive a team successful formed request and accept 
+* Step 5: Check the Recipe recommendations and vote for a favorite recipe 
+* Step 6: Check the decided recipe and enter the tutorial 
+* Step 7: Complete this collaborative cooking, publish a experience post to the Community
 
 ## 3. Technology Impact Results Feedback: 
 ### Observations: 
