@@ -11,20 +11,14 @@ Social Media Presence:
 # Link to the prototype, and instructions for how to deploy and use it, including any login
 credentials;
 # Summary: what is the problem/opportunity space and how did you address it?
+
+
 # Process: how did you tackle this problem? Use images and extended captions to explain
+
+
 the design process and how your ideas evolved. Mention any limitations and relevant
 theory. 
 # Include a list of who did what in the project. 
-Wireframes --- Sixuan Song
-Storyboards --- Sixuan Song
-Low-fidelity --- YUchen Pan
-High-fidelity-figma --- Zihan Chen
-A2 poster --- Sixuan Song
-Videos --- Zihan Chen
-User Testing --- Zihan Chen
-
-
-
 
 # Aim for no more than 1,000 words plus images. References not included in count.
 Reference in any style but be consistent. 
