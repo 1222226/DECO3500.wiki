@@ -501,3 +501,91 @@ Student 1: Yeah, it was pretty straightforward. I followed the instructions, and
 Student 2: The app was easy to use, but I think it could benefit from a short tutorial to walk new users through the steps.
 
 Student 3: It was clear, but I had a little trouble with ingredient matching. I had to figure out how it worked after trying a few times.
+
+**2. How was it to find cooking partners through the ingredient matching system? Was it easier or more difficult to socialize?**
+
+Student 1: I liked the ingredient matching system. It made it easier to start conversations since we could talk about what we’re cooking.
+
+Student 2: It wasn’t too hard to find cooking partners, but it took some time for people to respond. The matching system made things a bit easier overall.
+
+Student 3: I feel like it could have been faster if the app had more notifications.
+
+**3. Did the app help you effectively coordinate cooking time and kitchen space with other students?**
+
+Student 1: Yes, it was really helpful. We were able to find an available kitchen space easily and set a time that worked for everyone.
+
+Student 2: It was okay, but I think the app could be improved by showing real-time kitchen availability, especially during busy times.
+
+Student 3: I liked the way we could easily see kitchen availability, but during peak hours, it was hard to find a spot.
+
+**4. Did you feel overwhelmed or socially awkward while using the app? Did you find it easier to build connections and friendships with your group members by cooking together?**
+
+Student 1: I didn’t feel awkward at all. Cooking together was a great way to get to know everyone, and we had fun.
+
+Student 2: I felt a bit awkward at first because I didn’t know anyone, but cooking together helped ease the tension, and we ended up getting along well.
+
+Student 3: I think it would be embarrassing, especially when other people are chatting freely, and I am not good at chatting. I would mostly help silently, but because I am a person who rarely talks and is very shy.
+
+**5. Did you feel like the app helped you build lasting connections, or were they just short-term interactions? Would you be willing to contact your cooking partners for future events?**
+
+Student 1: I think these were more short-term interactions, but I wouldn’t mind joining another cooking session with the same people in the future.
+
+Student 2: It helped me make some great connections, but I don't think the cooking partners I met at the event and I will use the app together for other events in the future. We may be more inclined to contact each other individually to cook together after we become friends.
+
+Student 3: I didn’t really feel like it built lasting friendships, but I would be willing to try cooking with them again.
+
+**6. Did the community posting experience increase feelings of connection? Do you feel this feature encouraged further interaction or connection with other students?**
+
+Student 1: The community feature didn’t make a big difference for me. I felt more connected through the cooking itself than through the posts.
+
+Student 2: I liked seeing what other people were cooking, and it made me feel like I was part of something bigger. But I didn’t interact much beyond that.
+
+Student 3: The community posts were nice, but I think adding some more interaction features, like group challenges or events, could make it even better.
+
+**7. Were you able to pair up with students who had complementary ingredients? Did this reduce the amount of food you would have otherwise thrown away?**
+
+Student 1: Yes, the matching system worked well. We all had different ingredients, and we were able to use things that might have gone to waste.
+
+Student 2: The ingredient matching was great. We used up items that were about to expire.
+
+Student 3: The ingredient matching didn’t really work for me. We ended up using only a few ingredients, and a lot of things still went to waste.
+
+### Follow-up Discussion Based on Student Responses
+
+**Social Features and Group Interactions**
+
+**How can the app improve its approach to building trust and rapport among users?**
+
+Student 1: I think the app already does a good job because cooking together naturally builds trust. But maybe adding a feature where you can introduce yourself before cooking could help break the ice even more.
+
+Student 2: It would be nice to have a group chat feature before the cooking starts so we can get to know each other beforehand. This would make things less awkward once we meet in person.
+
+**Do you think additional features, such as group video or voice chat, would enhance the collaborative experience?**
+
+Student 3: I don’t think video or voice chat is necessary. The in-person interaction while cooking is enough, but a simple text chat to plan things beforehand would be helpful.
+
+**How comfortable would you be if the app suggested cooking partners based on your personality or cooking style? Would that make interactions easier or more complicated?**
+
+Student 1: That sounds interesting! If the app could match me with people who share my cooking style, it would make cooking together smoother.
+
+Student 2: It could make things easier, but it might also be limiting. Sometimes it’s fun to cook with people who do things differently.
+
+### Team Dynamics and Flexibility
+
+**Would you like to see more flexibility in scheduling or toppings?**
+
+Student 1: I had trouble with finding a suitable time during peak hours. It would help if the app had more time slots or allowed for flexible kitchen reservations.
+
+Student 2: I want to know what to do if we have reserved a specific public kitchen on the software, but someone else has occupied that kitchen at that time?
+
+**Do you think the group voting process helps bring together ideas, or does it create conflict?**
+
+Student 1: The voting system worked well for us. It was a quick way to agree on a recipe, and there wasn’t much conflict.
+
+Student 3: Voting created a bit of conflict because not everyone liked the same recipe. I think it would help if the app gave us suggestions based on what’s most compatible with everyone’s ingredients.
+
+**Would you prefer having a more structured cooking process, where tasks are assigned to each member, or do you like the current flexible system?**
+
+Student 1: I prefer having tasks assigned. It makes the process more organized, and there’s less confusion.
+
+Student 2: It would be better. Sometimes we didn’t know who was doing what, and it got a little chaotic.
