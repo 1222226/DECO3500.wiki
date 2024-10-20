@@ -76,21 +76,21 @@ Social spaces were used heavily not only to promote student accommodation but al
 Most of the respondents (Tester 1, 2, 3, 4) cook daily or almost every day, and sometimes they choose to cook with roommates or friends. The respondents generally prefer Chinese or simple meals, especially dishes that are quick and easy to prepare, like stir-fries, soups, and rice. For some people, cooking is more of a necessity (Tester 1, 2, 3), while for others (Tester 4, 5, 6), it’s a relaxing and enjoyable activity, though it also depends on the situation.
 
 ### Part 2: Socializing and Collaborative Cooking
-### Most respondents have a positive attitude toward cooking with others (Tester 2, 3, 4, 5, 6), viewing it as a social opportunity. However, a few respondents (Tester 1) have concerns about cooking with strangers due to social anxiety. Collaborative cooking is seen as a way to build relationships in a relaxed atmosphere, helping expand social circles, particularly in situations where international students from different cultural backgrounds can interact.
+Most respondents have a positive attitude toward cooking with others (Tester 2, 3, 4, 5, 6), viewing it as a social opportunity. However, a few respondents (Tester 1) have concerns about cooking with strangers due to social anxiety. Collaborative cooking is seen as a way to build relationships in a relaxed atmosphere, helping expand social circles, particularly in situations where international students from different cultural backgrounds can interact.
 
 ### Part 3: App Feature Requests
-### Respondents expressed a desire for the app to provide simple recipes, ingredient substitution suggestions, step-by-step instructions, a timer feature, and task assignment (Tester 5, 6). Additionally, some respondents would like the app to match users with similar interests and ensure fair division of tasks during cooking (Tester 2, 3, 4, 5). In terms of sharing ingredients, respondents are generally willing to share, but they want to ensure ingredient hygiene and fair distribution (Tester 2, 4, 5).
+Respondents expressed a desire for the app to provide simple recipes, ingredient substitution suggestions, step-by-step instructions, a timer feature, and task assignment (Tester 5, 6). Additionally, some respondents would like the app to match users with similar interests and ensure fair division of tasks during cooking (Tester 2, 3, 4, 5). In terms of sharing ingredients, respondents are generally willing to share, but they want to ensure ingredient hygiene and fair distribution (Tester 2, 4, 5).
 
 ### Part 4: Potential Challenges and Opportunities
 ### Challenges:
+* Differences in taste and opinions are seen as major challenges (Tester 2, 3, 4).
+* Cleaning issues might affect participation enthusiasm (Tester 6).
+* Communication and coordination difficulties during collaborative cooking could be a challenge (Tester 1).
 
-### Differences in taste and opinions are seen as major challenges (Tester 2, 3, 4).
-### Cleaning issues might affect participation enthusiasm (Tester 6).
-### Communication and coordination difficulties during collaborative cooking could be a challenge (Tester 1).
-### Opportunities: If the app can offer a good social experience, simplify the cooking process, and help users decide what to eat, they would be more likely to continue using and recommending the app (Tester 5, 6).
+**Opportunities:** If the app can offer a good social experience, simplify the cooking process, and help users decide what to eat, they would be more likely to continue using and recommending the app (Tester 5, 6).
 
 ### Part 5: Future Outlook and Suggestions
-### Improving Social Experience: Most respondents believe the app could help expand their social circle by cooking together, allowing them to meet new friends, especially international students from different cultural backgrounds (Tester 1, 2, 3, 4, 5).
+Improving Social Experience: Most respondents believe the app could help expand their social circle by cooking together, allowing them to meet new friends, especially international students from different cultural backgrounds (Tester 1, 2, 3, 4, 5).
 ### Mutual Evaluation Feature: Respondents have mixed feelings about this feature. Some think it can provide constructive feedback (Tester 5), while others worry that negative reviews could harm the user experience (Tester 6).
 ### Other Suggestions: Respondents hope the app remains simple and easy to use, provides multilingual support, and offers nutritional advice or health guidelines for group cooking (Tester 5, 6).
 
