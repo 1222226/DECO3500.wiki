@@ -440,11 +440,11 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 ### Figma(c)
 
 <div>
-    <img src="https://github.com/user-attachments/assets/51f5f5bb-5220-402a-90a0-609c3837b373" alt="Figma 1" width="300" height="200" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/27d20a84-20c2-4a17-b466-d9766b618b18" alt="Figma 2" width="300" height="200" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/9fcaec46-25f6-4321-a1a7-4cac61ec2e09" alt="Figma 3" width="300" height="200" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/fd5f4d5f-2b88-468f-bfbe-231463231fc4" alt="Figma 4" width="300" height="200" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/f7edee50-48ac-4aa8-807b-8c3a69d24fea" alt="Figma 5" width="300" height="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/51f5f5bb-5220-402a-90a0-609c3837b373" alt="Figma 1" width="500" height="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/27d20a84-20c2-4a17-b466-d9766b618b18" alt="Figma 2" width="500" height="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/9fcaec46-25f6-4321-a1a7-4cac61ec2e09" alt="Figma 3" width="500" height="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/fd5f4d5f-2b88-468f-bfbe-231463231fc4" alt="Figma 4" width="500" height="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/f7edee50-48ac-4aa8-807b-8c3a69d24fea" alt="Figma 5" width="500" height="300" style="float: left; margin-right: 10px;" />
 </div>
 
 [Figma](https://www.figma.com/design/WYCZJVMgsRhobny5yaH4TK/3500High-fi?node-id=0-1&t=b6CcMDhy2k5rKMz9-1)
@@ -458,11 +458,11 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 [Social Media (INS)](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
 <div>
-    <img src="https://github.com/user-attachments/assets/ace460b8-183f-4132-b394-d47af2e51db5" alt="Image 1" width="150" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/5bb2998d-5b06-4299-9b71-2ef10c5c9c79" alt="Image 2" width="150" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/aab605f6-bfff-44ff-91b6-5ba549db5ef2" alt="Image 3" width="150" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/92734641-bf87-46b1-af15-1f7cdf2f7737" alt="Image 4" width="150" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/296a9d95-4c5c-436f-ace7-6e8492a511f4" alt="Image 5" width="150" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/ace460b8-183f-4132-b394-d47af2e51db5" alt="Image 1" width="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/5bb2998d-5b06-4299-9b71-2ef10c5c9c79" alt="Image 2" width="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/aab605f6-bfff-44ff-91b6-5ba549db5ef2" alt="Image 3" width="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/92734641-bf87-46b1-af15-1f7cdf2f7737" alt="Image 4" width="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/296a9d95-4c5c-436f-ace7-6e8492a511f4" alt="Image 5" width="200" style="float: left; margin-right: 10px;" />
 </div>
 
 # Standup Feedback(c)
