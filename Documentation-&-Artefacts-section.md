@@ -438,11 +438,15 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 ### UX Goal(s)
 
 ### Figma(c)
-![Figma1](https://github.com/user-attachments/assets/51f5f5bb-5220-402a-90a0-609c3837b373)
-![Figma2](https://github.com/user-attachments/assets/27d20a84-20c2-4a17-b466-d9766b618b18)
-![Figma3](https://github.com/user-attachments/assets/9fcaec46-25f6-4321-a1a7-4cac61ec2e09)
-![Figma4](https://github.com/user-attachments/assets/fd5f4d5f-2b88-468f-bfbe-231463231fc4)
-![Figma5](https://github.com/user-attachments/assets/f7edee50-48ac-4aa8-807b-8c3a69d24fea)
+
+<div>
+    <img src="https://github.com/user-attachments/assets/51f5f5bb-5220-402a-90a0-609c3837b373" alt="Figma 1" width="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/27d20a84-20c2-4a17-b466-d9766b618b18" alt="Figma 2" width="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/9fcaec46-25f6-4321-a1a7-4cac61ec2e09" alt="Figma 3" width="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/fd5f4d5f-2b88-468f-bfbe-231463231fc4" alt="Figma 4" width="300" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/f7edee50-48ac-4aa8-807b-8c3a69d24fea" alt="Figma 5" width="300" style="float: left; margin-right: 10px;" />
+</div>
+
 
 [Figma](https://www.figma.com/design/WYCZJVMgsRhobny5yaH4TK/3500High-fi?node-id=0-1&t=b6CcMDhy2k5rKMz9-1)
 
