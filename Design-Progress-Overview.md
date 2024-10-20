@@ -8,8 +8,7 @@ Kickstarter Style Video:
 Social Media Presence:
 [Social Media](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
-# Link to the prototype, and instructions for how to deploy and use it, including any login
-credentials;
+# Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
 see Code and Readme.md 
 # Summary: what is the problem/opportunity space and how did you address it?
 
