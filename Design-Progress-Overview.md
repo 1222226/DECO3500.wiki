@@ -26,8 +26,6 @@ The app offers the option to choose between public or private kitchens, and user
 
 Additionally, users can rate each other’s cooking after the meal. We have implemented a points-based system that rewards users for maintaining kitchen cleanliness, helping to avoid conflicts related to communal space upkeep.
 
-In summary, our app aims to enhance both the practicality and social aspects of cooking for students in shared living spaces. By making cooking a more interactive and enjoyable experience, the app promotes social connections, helps reduce food waste, and alleviates feelings of isolation.
-
 # Process: how did you tackle this problem? Use images and extended captions to explain
 
 
