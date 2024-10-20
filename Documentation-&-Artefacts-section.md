@@ -580,14 +580,11 @@ After that, we reassessed the direction of the project. We were faced with two t
 ## Standup 2
 
 During this Stand-up meeting, we presented a frontend prototype showing how students can add ingredients and select a menu.After gaining a thorough understanding of our current feature design and technical implementation, our tutor acknowledged and appreciated our new app design, encouraging us to further develop and refine its functionalities. She believed that we had established a solid foundation and saw the potential for deeper exploration in terms of functionality and user experience. 
-![2dcf0149626e0aedb73dc739c3bb377](https://github.com/user-attachments/assets/48d51a33-df14-4c99-bace-466aad4c1465)
-![f4a2e8138ac6fca33b024c9ec5de30d](https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890)
-![0a61956d205882fbc4509aa32363c27](https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8)
 
 <div>
-    <img src="https://github.com/user-attachments/assets/48d51a33-df14-4c99-bace-466aad4c1465" alt="Figma 1" width="400" height="250" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890" alt="Figma 2" width="400" height="250" style="float: left; margin-right: 10px;" />
-    <img src="https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8" alt="Figma 3" width="400" height="250" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/48d51a33-df14-4c99-bace-466aad4c1465" alt="Figma 1" width="200" style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/89239dee-34b6-4f2b-8c0f-db117a49b890" alt="Figma 2" width="200"  style="float: left; margin-right: 10px;" />
+    <img src="https://github.com/user-attachments/assets/fe1e84d8-e7f2-499d-9fa8-343ac71cc8a8" alt="Figma 3" width="200"  style="float: left; margin-right: 10px;" />
 </div>
 
 
