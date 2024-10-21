@@ -1,5 +1,5 @@
 
-# Conference poster & Promotional Material: link to this up front so we see it first; 
+# Conference Poster & Promotional Material
 A2 Poster: [Poster PDF](https://drive.google.com/file/d/1cmICVKN6mAXXjNtOammPhc1SzZ1UcutF/view?usp=sharing)
 
 Kickstarter Style Video:
@@ -8,15 +8,17 @@ Kickstarter Style Video:
 Social Media Presence:
 [Social Media](https://www.instagram.com/cookdevcook/profilecard/?igsh=MTcwMHkzcmF6dzg4NA==)
 
-# Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
+# Link to the Prototype & Instructions with Login Credentials
 see Code and Readme.md 
-# Summary: what is the problem/opportunity space and how did you address it?
+# Address to Problem / Opportunity Space
 
 ## Problem/Opportunity Space:
 
-he main issue we identified through research is the social and emotional challenges that international students face while living in student accommodations, especially when it comes to cooking and using communal dining spaces. Social interactions are really important for students’ mental health, and sharing meals is a great way to reconnect with others and make new friends. However, cooking for others can feel like a lot of pressure, and many students fear being judged for their cooking skills. This can lead to stress and anxiety, especially for those who are new to living on their own. We also found that students tend to value living with people they get along with more than the actual accommodation conditions, which makes forming social connections a huge part of their experience.
+The main issue we identified through research is the social and emotional challenges that international students face while living in student accommodations, especially when it comes to cooking and using communal dining spaces. Social interactions are really important for students’ mental health, and sharing meals is a great way to reconnect with others and make new friends. However, cooking for others can feel like a lot of pressure, and many students fear being judged for their cooking skills. This can lead to stress and anxiety, especially for those who are new to living on their own. We also found that students tend to value living with people they get along with more than the actual accommodation conditions, which makes forming social connections a huge part of their experience.
 
 Aside from the emotional challenges, there are practical concerns like the need for convenience, affordability, and maintaining cultural identity through food. A lot of students don’t plan meals ahead and stick to a repetitive diet, which can result in food waste and a lack of variety. International students, in particular, face difficulties in finding the right ingredients for their cultural meals, which can affect their sense of identity and comfort.
+
+![Living Away From Home](https://github.com/user-attachments/assets/9dfbb092-76b8-42dd-9408-ef86b8e25f57)
 
 ## How We Addressed It:
 
