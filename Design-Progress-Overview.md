@@ -88,6 +88,57 @@ Limitations: While the app addresses many core issues, there are still challenge
 
 
 # Include a list of who did what in the project. 
+### Poster design and content:
+Sigourney
+### A2 Poster printing (physical poster):
+Zihan
+### Three-minute pitch script:
+Zihan & Sigourney
+### Explicit connection to social (collaborative) and mobile (contextual) computing concepts:
+Zihan & Yuqiao
+### Multi-user prototype for demo:
+All team members
+## Artefact and Process (GitHub & Wiki):
+### 1000-word design process overview (wiki page):
+All team members
+### Academic papers and secondary research, sources, insights:
+Sigourney
+### Primary user/context research activities, data collection, analysis, and insights:
+### Interviews:
+Zihan
+### Observations:
+Yuqiao
+### Probes or other engagements with users/contexts of use:
+Yucheng
+## Design Requirements (Initial and Revised):
+### Ideation (e.g., sketches, mindmaps, brainstorming notes):
+Sigourney
+### Scenario development:
+Sigourney
+### Inspiration/mood boards:
+Zihan
+### Interaction storyboards:
+Sigourney
+### UX goals:
+Zihan
+### Figma Prototype:
+zihan
+## Prototyping Process / Construction / Iterative Builds:
+### Evidence of genuine user involvement:
+Sigourney & Zihan
+### Methods used:
+Sigourney
+### Evaluation outcomes:
+Zihan
+## Source Code (including comments) on Public GitHub Repository:
+### Source code:
+Yuqiao & Yucheng
+### Readme.md file:
+Yucheng
+### Promotional Material (including Poster):
+Sigourney & Zihan
+### Ethics Analysis / Discussion (Wiki Page):
+Yuqiao
 
 # Aim for no more than 1,000 words plus images. References not included in count.
 Reference in any style but be consistent. 
