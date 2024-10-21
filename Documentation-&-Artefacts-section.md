@@ -323,6 +323,7 @@ Part 5: Future Outlook & Suggestions
 **Tester 6:** I hope it supports multiple languages to attract more international students from different cultural backgrounds, promoting cross-cultural exchange.
 
 ### **Summary of key points of the interview**
+![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficul](https://github.com/user-attachments/assets/5a5b7a1e-fea5-4976-aa25-7f1d8283ec51)
 ### Part 1: Background and Daily Habits
 Most of the respondents (Tester 1, 2, 3, 4) cook daily or almost every day, and sometimes they choose to cook with roommates or friends. The respondents generally prefer Chinese or simple meals, especially dishes that are quick and easy to prepare, like stir-fries, soups, and rice. For some people, cooking is more of a necessity (Tester 1, 2, 3), while for others (Tester 4, 5, 6), it’s a relaxing and enjoyable activity, though it also depends on the situation.
 
@@ -365,8 +366,6 @@ The app should offer customized interaction models based on the user's living ar
 The app should introduce an ingredient-sharing feature where users can offer surplus ingredients to their neighbors. In addition, the app can provide intelligent recipe suggestions based on available ingredients, helping users make the most of what they have and reducing food waste.
 3. Task Automation and Support
 To alleviate the burden of cooking alone, the app could incorporate features such as task automation and clear role assignments during group cooking. This would reduce the users’ concerns about cleaning and portion management, making cooking a more enjoyable and social activity.
-
-![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficul](https://github.com/user-attachments/assets/9aebc7f8-d5ad-405a-b853-4b4b0058bbe0)
 
 ### Survey(p)
 
