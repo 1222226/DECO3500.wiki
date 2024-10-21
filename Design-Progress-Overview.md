@@ -33,22 +33,12 @@ We began by clearly defining the problem: international students in student acco
 
 After identifying these issues, we conducted literature research to understand the broader context and theoretical background. This research helped us frame our initial ideas, and then we moved on to interviews and observations to gain direct insights from our target audience.
 
-## 1. Problem Definition
-
-### Main Challenges Identified
-
-* International students often don’t know how to take the first step in making new friends from different countries, even though they are eager to connect, they struggle with finding the right way to initiate.
-* When living alone, international students frequently face the issue of not knowing what to eat and lack effective meal planning.
-* There is significant social pressure and anxiety when sharing a kitchen and cooking with strangers, as they fear being judged by others.
-* Cultural differences in food preferences create obstacles in choosing ingredients and cooking habits.
-* There are limited options for meal planning and collaboration, and students lack convenient tools to help them organize and execute group meals.
-
-## 2. Literature Research
+## 1. Literature Research
 We explored existing research on social dining, international students' mental health, and communal living. The literature highlighted the importance of shared dining in fostering social connections and improving well-being, but also pointed out the potential stress and conflicts that can arise in communal spaces. This helped us gain a deeper understanding of the emotional and social aspects of the problem.
 
 **Related Theory:** Theories regarding communal dining spaces and their impact on mental health provided the foundation for our design approach. We learned that while shared meals can strengthen relationships, they can also lead to anxiety when there is pressure to perform or meet social expectations.
 
-## 3. Interviews and Observations
+## 2. Interviews and Observations
 
 Building on the theoretical foundation, we conducted interviews and observations with international students living in student accommodations with both shared and private kitchens. This allowed us to gather real insights into how students navigate social interactions and their experiences with cooking in communal spaces.
 
@@ -59,6 +49,20 @@ Building on the theoretical foundation, we conducted interviews and observations
 * Desired app features include simple recipes, ingredient substitution, task division, and better communication before cooking. They also emphasized the importance of food hygiene and fairness in ingredient sharing.
 * Challenges included differing taste preferences, kitchen cleanliness, and coordination in group cooking.
 * Participants suggested the app could improve social experiences, offer multi-language support, and provide nutritional advice.
+
+## 3. Problem Definition
+
+### Main Challenges Identified
+
+* International students often don’t know how to take the first step in making new friends from different countries, even though they are eager to connect, they struggle with finding the right way to initiate.
+* When living alone, international students frequently face the issue of not knowing what to eat and lack effective meal planning.
+* There is significant social pressure and anxiety when sharing a kitchen and cooking with strangers, as they fear being judged by others.
+* Cultural differences in food preferences create obstacles in choosing ingredients and cooking habits.
+* There are limited options for meal planning and collaboration, and students lack convenient tools to help them organize and execute group meals.
+
+![1](https://github.com/user-attachments/assets/b2c11428-f537-4bdc-b429-efe2412a0338)
+
+![2](https://github.com/user-attachments/assets/1a63b30c-b299-4eaa-8f40-707eec4bcdf1)
 
 ### 4. Initial Design and Features
 Based on our findings, we developed a collaborative cooking app that focuses on reducing social pressure and making cooking a more enjoyable group activity. The app’s key features included:
