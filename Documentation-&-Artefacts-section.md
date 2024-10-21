@@ -537,6 +537,8 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 
 ### Interaction storyboards(s)
 
+![Blank Simple 6 Panel Storyboard](https://github.com/user-attachments/assets/0c067468-c41e-43ae-856b-94f33afe360a)
+
 ### UX Goal(s)
 
 ### Figma(c)
