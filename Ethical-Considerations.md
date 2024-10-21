@@ -41,3 +41,6 @@ Different cultural backgrounds may lead to conflicts in collaborative cooking du
 ### Tools and Solutions:
 Culturally Sensitive Options offer diverse recipe recommendations with cultural labels.
 Users can discuss ingredients and recipes in the forum to enhance cross-cultural understanding.
+
+
+# Ethical Disclaimer
