@@ -44,3 +44,4 @@ Users can discuss ingredients and recipes in the forum to enhance cross-cultural
 
 
 # Ethical Disclaimer
+[2_Ethical_Disclaimer.pdf](https://github.com/user-attachments/files/17455870/2_Ethical_Disclaimer.pdf)
