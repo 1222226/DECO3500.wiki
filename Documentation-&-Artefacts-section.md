@@ -366,6 +366,8 @@ The app should introduce an ingredient-sharing feature where users can offer sur
 3. Task Automation and Support
 To alleviate the burden of cooking alone, the app could incorporate features such as task automation and clear role assignments during group cooking. This would reduce the users’ concerns about cleaning and portion management, making cooking a more enjoyable and social activity.
 
+![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficul](https://github.com/user-attachments/assets/9aebc7f8-d5ad-405a-b853-4b4b0058bbe0)
+
 ### Survey(p)
 
 **How do you usually meet or interact with your neighbor?**
@@ -502,7 +504,7 @@ For Cassie, the experience was satisfying not only because she used up her ingre
 
 **User Scenario 2: Preferring a Private Kitchen**
 
-![2](https://github.com/user-attachments/assets/50e35e34-4d97-4fef-b2f9-216debd46830)
+![2](https://github.com/user-attachments/assets/7a6e8a5e-c59d-4308-af2b-b6a81da070ce)
 
 _Goal:_
 
