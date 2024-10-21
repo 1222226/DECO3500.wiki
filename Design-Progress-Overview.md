@@ -71,16 +71,28 @@ Based on our findings, we developed a collaborative cooking app that focuses on 
 * The ability to choose between private and public kitchens for cooking.
 * Simple, user-friendly design to foster spontaneous group cooking.
 
+Framework
+![Copy of frame 3500 (1)](https://github.com/user-attachments/assets/d2d46385-abfc-4bfe-a57e-ccf6ac492347)
+
+Figma Prototype
+![3500High-fi](https://github.com/user-attachments/assets/182890db-698b-48a9-9ef8-5ba8914ec60b)
+
+Final Prototype
+![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficul (1)](https://github.com/user-attachments/assets/1dfe7ddc-c3fe-4acb-8f54-3f11b0fdfeb8)
+
 ### 5. Iterating Based on Feedback
-<img src="https://github.com/user-attachments/assets/0466a338-e3c6-4cd5-b771-1cc3b9eda1f6" alt="Image 1" style="width: 300px; height: auto;">
-<img src="https://github.com/user-attachments/assets/2cbccfb0-1bf1-47e8-a9ee-4328fab66e6c" alt="Image 2" style="width: 300px; height: auto;">
-<img src="https://github.com/user-attachments/assets/f5f89041-fae4-49ac-a3f2-9f51f2115c44" alt="Image 3" style="width: 300px; height: auto;">
 
 As we continued testing the app, we refined the design by addressing additional user needs, such as:
 
 * Adding options to choose specific cuisines, gender preferences, and locations.
 * Handling cancellations and incomplete ingredients in group cooking sessions.
 * Introducing more detailed feedback mechanisms and nutritional advice.
+
+<img src="https://github.com/user-attachments/assets/0466a338-e3c6-4cd5-b771-1cc3b9eda1f6" alt="Image 1" style="width: 300px; height: auto;">
+
+<img src="https://github.com/user-attachments/assets/2cbccfb0-1bf1-47e8-a9ee-4328fab66e6c" alt="Image 2" style="width: 300px; height: auto;">
+
+<img src="https://github.com/user-attachments/assets/f5f89041-fae4-49ac-a3f2-9f51f2115c44" alt="Image 3" style="width: 300px; height: auto;">
 
 ### 6. Final Refinements and Limitations
 
