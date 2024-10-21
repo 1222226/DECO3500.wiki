@@ -65,11 +65,8 @@ Based on our findings, we developed a collaborative cooking app that focuses on 
 
 ### 5. Iterating Based on Feedback
 <img src="https://github.com/user-attachments/assets/0466a338-e3c6-4cd5-b771-1cc3b9eda1f6" alt="Image 1" style="width: 300px; height: auto;">
-
 <img src="https://github.com/user-attachments/assets/2cbccfb0-1bf1-47e8-a9ee-4328fab66e6c" alt="Image 2" style="width: 300px; height: auto;">
-
 <img src="https://github.com/user-attachments/assets/f5f89041-fae4-49ac-a3f2-9f51f2115c44" alt="Image 3" style="width: 300px; height: auto;">
-
 
 As we continued testing the app, we refined the design by addressing additional user needs, such as:
 
