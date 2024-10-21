@@ -35,7 +35,7 @@ After identifying these issues, we conducted literature research to understand t
 
 ## 1. Problem Definition
 
-### The main challenges we identified include:
+### Main Challenges Identified
 
 * International students often don’t know how to take the first step in making new friends from different countries, even though they are eager to connect, they struggle with finding the right way to initiate.
 * When living alone, international students frequently face the issue of not knowing what to eat and lack effective meal planning.
@@ -91,7 +91,7 @@ Limitations: While the app addresses many core issues, there are still challenge
 
 
 
-# Include a list of who did what in the project. 
+# List of Tasks for Team Members
 ### Poster design and content:
 Sigourney
 ### A2 Poster printing (physical poster):
