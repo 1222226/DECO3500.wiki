@@ -1,4 +1,4 @@
-document your evaluations with users, methods you have selected and any analysis of evaluation data.
+
 # Conference poster & Promotional Material: link to this up front so we see it first; 
 A2 Poster: [Poster PDF](https://drive.google.com/file/d/1cmICVKN6mAXXjNtOammPhc1SzZ1UcutF/view?usp=sharing)
 
