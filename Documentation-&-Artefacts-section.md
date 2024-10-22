@@ -608,6 +608,13 @@ Design Walkthrough method evaluates design choices by iteratively walking throug
 The Design Walkthrough highlighted how specific collaborative environments require thoughtful evaluation of user interactions, task clarity, and feedback mechanisms (Liu & Steed, 2021). These collaborative dynamics, including ingredient sharing and team creation, encourage social collaboration, team formation, and shared cooking in the prototype. It is critical to assess how well users understand and execute these actions in a group setting.
 In addition, the iterative feedback loop of the method allows the team to continuously improve the design based on real user interaction patterns, adapting it to mobile and social environments. The flexibility of this method helps to discover challenges such as ingredient matching or recipe selection in a mobile environment, ensuring that users can intuitively navigate the app's features.
 
+References: 
+
+Light, B., Burgess, J., & Duguay, S. (2018). The walkthrough method: An approach to the study of apps. New Media & Society, 20(3), 881–900. https://doi.org/10.1177/1461444816675438
+
+Liu, Q., & Steed, A. (2021). Social Virtual Reality Platform Comparison and Evaluation Using a Guided Group Walkthrough Method. Frontiers in Virtual Reality, 2. https://doi.org/10.3389/frvir.2021.668181
+
+
 ## Evaluation Protocol
 ### 1. Scenario: Teaming up for collaborative cooking using a mobile APP 
 * **Background:** Three international students who living in the same student accommodation building in their first semester in Brisbane do not know each other. They usually cook alone and have basic cooking skills. They are now using a mobile APP designed to encourage collaboration by matching their own ingredients with those of other students to create a shared cooking experience. 
