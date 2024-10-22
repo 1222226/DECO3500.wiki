@@ -140,7 +140,7 @@ Zihan
 ### Interaction storyboards:
 Sigourney
 ### UX goals:
-Zihan
+Sigourney
 ### Figma Prototype:
 zihan
 ## Prototyping Process / Construction / Iterative Builds:
