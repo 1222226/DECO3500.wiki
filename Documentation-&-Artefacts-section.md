@@ -385,11 +385,7 @@ Having fun 75%
 Reduce loneliness 25%
 
 
-
-
 Thesse indicates that majority of students in student accommodation do not have a strong connection with their neighbors, while they have requirements to social to make fun and reduce loneliness 
-
-
 
 
 **How interested would you be in cooking collaboratively with others?**
@@ -417,11 +413,7 @@ I don’t know my neighbors well enough 50%
 Different eating habits 35%
 
 
-
-
 These indicates that the majority of students don’t cook with others oftenly, but they are not against it. This is mainly because there is not a strong connection between students, and their tastes may also vary. If we can match students with similar tastes or those who want to cook the same type of dish, and enable them to communicate online, it could potentially promote collaboration in cooking among students.
-
-
 
 
 **Where would you always cook with others?**
@@ -446,14 +438,8 @@ Checking meals and health related data 10%
 Sharing comments 50% 
 
 
-
-
 These tell us our app should include inviting others to students private kitchen, and focusing on grouping students, sharing recipes and communication among all students. 
 
-
-
-
-## Design Requirements(initial&revised)(p)
 
 ## Design Concept Process
 ### Ideation (s)
