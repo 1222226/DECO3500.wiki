@@ -82,7 +82,7 @@ Final Prototype
 
 ### 5. Iterating Based on Feedback
 
-As we continued testing the app, we refined the design by addressing additional user needs, such as:
+As we continued testing the app with the Design Walkthrough Method, we refined the design by addressing additional user needs, such as:
 
 * Adding options to choose specific cuisines, gender preferences, and locations.
 * Handling cancellations and incomplete ingredients in group cooking sessions.
