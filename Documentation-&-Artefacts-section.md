@@ -542,6 +542,48 @@ After the meal, Sato and John linger in the kitchen, enjoying the peaceful setti
 
 ### UX Goal(s)
 
+**UX Goal 1: Promote Social Connections**
+
+_Goal:_ Provide an environment where students can easily make social connections, especially in shared living environments such as student residences.
+
+_Why:_ Research shows that international students often feel lonely and lack social outlets when living away from home. Cooking is a familiar, enjoyable activity that brings people together, providing a natural way to build friendships and community connections.
+
+**UX Goal 2: Promote Efficient Ingredient Management**
+
+_Goal:_ Provide an ingredient matching mechanism to help users minimize food waste, allowing them to share leftover ingredients collaborate on meals, and recommend recipes based on the ingredients available to the group.
+
+_Why:_ Many students purchase ingredients but do not fully use them, resulting in food waste. Implementing an efficient ingredient management system will not only help reduce waste but also encourage collaboration.
+
+**UX Goal 3: Support Cultural and Emotional Inclusivity**
+
+_Goal:_ Allow users to personalize the cooking experience based on their cultural preferences, providing recipe suggestions that match a variety of cuisines. Additionally, provides an environment that encourages users to share their cultural traditions and cuisines.
+
+_Why:_ For international students, cooking is often a way to stay connected to their home culture. Provide comfort and a sense of emotional support by supporting cultural inclusion.
+
+**UX Goal 4: Optimize Mobile Usability**
+
+_Goal:_ Ensure that it is optimized for mobile use, with a simple, clear interface that allows users to easily navigate, manage notifications, and coordinate group cooking classes without excessive cognitive load.
+
+_Why:_ Students are often on the go and rely heavily on mobile devices for scheduling. The mobile-first design ensures that users can quickly and easily access and use app features via their smartphones, making the app more convenient and accessible.
+
+**Connect UX Goals and User Scenarios**
+
+**Cassie’s story** supports **UX Goal 1** by enabling the connection between students from different cultural backgrounds. This meets her emotional needs for social interaction and belonging, helping her recreate the group dining experience she missed.
+
+**Cassie’s story** supports **UX Goal 2** by allowing matching with other students who have complementary ingredients. Addressing food waste by maximizing the use of extra available ingredients.
+
+**Sato’s story** supports **UX Goal 3** by ensuring a controlled number of participants and providing a quiet, small, social environment. This fits his cultural preference for a calm and respectful environment.
+
+**Sato’s story** supports **UX Goal 4** by ensuring a mobile-first approach, reducing cognitive load, and simplifying the planning process.
+
+**Linking to Research, Analysis, and Conceptual Design**
+
+UX Goal 1 and Cassie’s Story were based on interview findings that showed cooking together was one of the most desirable activities to build social connections and reduce loneliness. This reflects a core user need found in the research: a desire for spontaneous, low-pressure social interactions. To this end, the app’s design features group cooking classes and ingredient matching to enhance social interactions.
+
+UX Goal 2 and Cassie’s Story were based on the concerns many respondents had about wasting ingredients due to a lack of meal planning or having no one to share leftovers with. With these insights in mind, an ingredient matching system was designed to ensure that students were able to use up all of their food. This feature directly ties into our conceptual design goal of promoting sustainability and encouraging resource sharing through the app’s ingredient basket feature.
+
+UX Goal 4 and Sato’s Story were based on the observation that students from different cultural backgrounds sought a quieter, more controlled environment when cooking. This reflects the goal of providing culturally sensitive and inclusive options for users who may not be comfortable with large group activities. The conceptual framework proposes private and communal kitchen options, allowing users to choose the environment that best suits their preferences, i.e. providing emotional support and a customizable experience for different user groups.
+
 ### Figma(c)
 
 <div>
