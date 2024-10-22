@@ -34,7 +34,7 @@ We began by clearly defining the problem: international students in student acco
 After identifying these issues, we conducted literature research to understand the broader context and theoretical background. This research helped us frame our initial ideas, and then we moved on to interviews and observations to gain direct insights from our target audience.
 
 ## 1. Literature Research
-We explored existing research on social dining, international students' mental health, and communal living. The literature highlighted the importance of shared dining in fostering social connections and improving well-being, but also pointed out the potential stress and conflicts that can arise in communal spaces. This helped us gain a deeper understanding of the emotional and social aspects of the problem.
+We explored existing research on social dining, international students' mental health, and communal living. The literature highlighted the importance of shared dining in fostering social connections and improving well-being but also pointed out the potential stress and conflicts that can arise in communal spaces. This helped us gain a deeper understanding of the emotional and social aspects of the problem.
 
 **Related Theory:** Theories regarding communal dining spaces and their impact on mental health provided the foundation for our design approach. We learned that while shared meals can strengthen relationships, they can also lead to anxiety when there is pressure to perform or meet social expectations.
 
@@ -78,11 +78,11 @@ Figma Prototype
 ![3500High-fi](https://github.com/user-attachments/assets/182890db-698b-48a9-9ef8-5ba8914ec60b)
 
 Final Prototype
-![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficul (1)](https://github.com/user-attachments/assets/1dfe7ddc-c3fe-4acb-8f54-3f11b0fdfeb8)
+![Differences in taste and disagreements are the main challenges  Cleanliness issues may affect the motivation to participate  Communication and coordination during collaborative cooking is difficult (1)](https://github.com/user-attachments/assets/1dfe7ddc-c3fe-4acb-8f54-3f11b0fdfeb8)
 
 ### 5. Iterating Based on Feedback
 
-As we continued testing the app with the Design Walkthrough Method, we refined the design by addressing additional user needs, such as:
+We continued testing the app with the Design Walkthrough Method, as this method helps identify ongoing user engagement, social dynamics, and mobile-specific behavioral aspects and is therefore more appropriate for our prototype than expert evaluations that predict user usability. We refined the design by addressing additional user needs, such as:
 
 * Adding options to choose specific cuisines, gender preferences, and locations.
 * Handling cancellations and incomplete ingredients in group cooking sessions.
